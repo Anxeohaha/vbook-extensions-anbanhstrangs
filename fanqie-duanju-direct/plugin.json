@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Fanqie] Phim Ngắn Direct",
     "author": "anbanhstrangs",
-    "version": 3,
+    "version": 4,
     "source": "https://hongguoduanju.com",
     "regexp": "(https?://)?(www\\.)?hongguoduanju\\.com/detail\\?series_id=\\d+",
-    "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị riêng để lấy link phát, dự phòng api.vsaa.cn). Ba kênh đoản kịch, mạn kịch, động mạn, tìm kiếm, chi tiết và xem từng tập. Nếu bị giới hạn phát ẩn danh, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn.",
+    "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị) kèm kênh đoản kịch và mạn kịch Thất Miêu phát được thật qua m3u8, vì Fanqie đang chặn phát ẩn danh và server dự phòng cũ đã chết. Tìm kiếm gộp hai nguồn, chi tiết và xem từng tập; phim Fanqie trùng tên bên Thất Miêu sẽ tự chuyển sang link Thất Miêu. Nếu muốn phát trực tiếp Fanqie, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn.",
     "locale": "zh-CN",
     "type": "video",
     "nsfw": false,
