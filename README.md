@@ -1,6 +1,6 @@
 # vBook Extensions — anbanhstrangs
 
-Bộ plugin vBook cho truyện chữ, manga, nghe sách và video Trung Quốc.
+Bộ plugin vBook (đã mã hoá) cho truyện chữ, manga, nghe sách và video Trung Quốc.
 
 ## Thêm vào vBook
 
@@ -35,5 +35,6 @@ https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/
 | [Shuqi] Thư Kỳ | novel | v1 | Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. Bảng xếp hạng nam tần, nữ tần, toàn trạm, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương kể cả chương VIP qua CDN. |
 | [QQ] Tencent Comics | comic | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. Trang chủ, bảng tăng vọt, thể loại, tìm kiếm, chi tiết, mục lục và đọc từng chương; chương VIP cần cookie tài khoản đã mua. |
 | [Zongheng] Tung Hoành | novel | v1 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. |
+| [Readnovel] Hồng Tụ Thiêm Hương | novel | v1 | Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn. |
 
-Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua.
+Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua. Không chia sẻ cookie cho người khác.

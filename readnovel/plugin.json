@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[Readnovel] Hồng Tụ Thiêm Hương",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.readnovel.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?readnovel\\.com/book/\\d+/?",
+    "description": "Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.readnovel.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập Hồng Tụ (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
