@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Qimao] Thất Miêu",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://api-bc.wtzw.com",
+    "regexp": "(https?://)?api-bc\\.wtzw\\.com/api/v4/book/detail\\?id=\\d+.*",
+    "description": "Truyện chữ Thất Miêu / Qimao (七猫小说) lấy trực tiếp API ứng dụng chính thức, ký MD5 và giải mã AES nội dung chương. Bảng xếp hạng nam nữ, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương miễn phí.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://api-bc.wtzw.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

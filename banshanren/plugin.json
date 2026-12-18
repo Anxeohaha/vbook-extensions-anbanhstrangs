@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Banshanren] Ban Sơn Nhân",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.banshanren.org",
+    "description": "搬山人小说网 (banshanren.org) - Truyện chữ Trung Quốc đọc miễn phí, có tab mới cập nhật, mới lên sóng, nhân khí, bảng xếp hạng và thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Nội dung người lớn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?banshanren\\.org/banshan/\\d+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.banshanren.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

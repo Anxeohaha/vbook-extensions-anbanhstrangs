@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "name": "[Qidian] Khởi Điểm",
+    "author": "anbanhstrangs",
+    "version": 3,
+    "source": "https://m.qidian.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?qidian\\.com/book/\\d+/?",
+    "description": "Tiểu thuyết Qidian / Khởi Điểm (m.qidian.com) qua dữ liệu SSR của bản di động. Bảng xếp hạng nguyệt phiếu, bán chạy, sách mới, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương; dán cookie đăng nhập vào cài đặt nguồn để đọc toàn văn chương VIP đã mua, có nút kiểm tra cookie còn sống hay không.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.qidian.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập Qidian (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  },
+  "actions": {
+    "check_cookie": {
+      "name": "Kiểm tra cookie đăng nhập",
+      "description": "Gọi trang tài khoản Qidian để xem cookie đã dán còn nhận đăng nhập hay đã hết hạn",
+      "script": "checkcookie.js"
+    }
+  }
+}

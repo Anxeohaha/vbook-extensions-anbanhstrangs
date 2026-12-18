@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Baozi] Bánh Bao Manga",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://cn.bzmanga.com",
+    "description": "Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(cn\\.|www\\.|tw\\.)?bzmanga\\.com/comic/[^/]+/?",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://cn.bzmanga.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

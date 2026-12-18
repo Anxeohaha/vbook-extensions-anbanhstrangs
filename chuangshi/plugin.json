@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[QQ] Sáng Thế Trung Văn",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.chuangshi.qq.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?chuangshi\\.qq\\.com/detail/\\d+/?",
+    "description": "Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. Thể loại Huyền huyễn, Võ hiệp, Lịch sử, Du hí, Khoa huyễn, Khinh tiểu thuyết, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương; dán cookie đăng nhập QQ vào cài đặt nguồn để đọc chương đã mua.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.chuangshi.qq.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập QQ / Sáng Thế Trung Văn (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[Zongheng] Tung Hoành",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.zongheng.com",
+    "regexp": "(https?://)?(www\\.)?zongheng\\.com/(detail|book)/\\d+(\\.html)?/?",
+    "description": "Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.zongheng.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập Tung Hoành (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

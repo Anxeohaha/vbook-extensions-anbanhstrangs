@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Bilixs] Bili Tiểu Thuyết",
+    "author": "anbanhstrangs",
+    "version": 2,
+    "source": "https://www.bilixs.net",
+    "regexp": "(https?://)?(www\\.)?(bilixs\\.net|bilinovel\\.net|linovelib\\.com)/(book|novel)/\\d+\\.html",
+    "description": "Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.bilixs.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

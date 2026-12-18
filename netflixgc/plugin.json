@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "[NetflixGC] Nại Phi Công Xưởng",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.netflixgc.com",
+    "description": "奈飞工厂 (netflixgc.com) - Phim điện ảnh, phim bộ, mạn kịch, tổng nghệ và phim tài liệu, nhiều nguồn phát m3u8. Tab kênh, tìm kiếm, chi tiết phim, danh sách tập và phát trực tiếp.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?netflixgc\\.com/voddetail/\\d+\\.html",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "gen": "gen.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain (đổi khi site chuyển tên miền)",
+      "default": "https://www.netflixgc.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

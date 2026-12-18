@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[JJWXC] Tấn Giang Văn Học",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.jjwxc.net",
+    "regexp": "(https?://)?(app-cdn\\.|m\\.|www\\.)?jjwxc\\.net/(androidapi/novelbasicinfo\\?novelId=\\d+|book2/\\d+|onebook\\.php\\?novelid=\\d+)",
+    "description": "Tấn Giang Văn Học Thành (jjwxc.net) lấy trực tiếp API app Android chính thống. Ngôn tình, thuần ái, bách hợp, vô CP, huyền huyễn, đô thị, cổ đại, trọng sinh, tìm kiếm, chi tiết, mục lục và đọc chương; chương VIP cần token tài khoản đã mua dán vào cài đặt nguồn.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.jjwxc.net",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Token/cookie đăng nhập Tấn Giang (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

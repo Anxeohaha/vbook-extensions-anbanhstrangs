@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Fanqie] Phim Ngắn Direct",
+    "author": "anbanhstrangs",
+    "version": 2,
+    "source": "https://hongguoduanju.com",
+    "regexp": "(https?://)?(www\\.)?hongguoduanju\\.com/detail\\?series_id=\\d+",
+    "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon port từ nguồn Legado fqapp), dự phòng link phát qua api.vsaa.cn khi API trực tiếp bị giới hạn thiết bị ẩn danh. Ba kênh đoản kịch, mạn kịch, động mạn, tìm kiếm, chi tiết và xem từng tập.",
+    "locale": "zh-CN",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hongguoduanju.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

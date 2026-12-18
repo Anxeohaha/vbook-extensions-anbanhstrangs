@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://m.dm5.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. Tất cả truyện, mới cập nhật, thể loại nhiệt huyết, mạo hiểm, kỳ huyễn, huyền nghi, thiếu nữ, khoa huyễn, học đường, hài hước, đang ra, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc từng chương.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[DM5] Động Mạn Ốc",
+    "nsfw": false,
+    "regexp": "(https?://)?(www\\.|m\\.)?dm5\\.com/manhua-[^/]+/?",
+    "source": "https://m.dm5.com",
+    "type": "comic",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

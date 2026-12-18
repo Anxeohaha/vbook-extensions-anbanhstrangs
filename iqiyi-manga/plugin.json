@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[iQIYI] Manga Miễn Phí",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://manhua.iqiyi.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?manhua\\.iqiyi\\.com/detail/\\d+",
+    "description": "Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. Tab nhân khí, mới cập nhật, mới lên sóng, đang ra, đã hoàn thành và thể loại; tìm kiếm chỉ giữ truyện tranh miễn phí, xem chi tiết, mục lục và đọc ảnh chương bản gốc.",
+    "locale": "zh-CN",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://manhua.iqiyi.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

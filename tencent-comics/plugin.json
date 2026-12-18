@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[QQ] Tencent Comics",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.ac.qq.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?ac\\.qq\\.com/(comic/index/id/\\d+|Comic/comicInfo/id/\\d+)",
+    "description": "Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. Trang chủ, bảng tăng vọt, thể loại, tìm kiếm, chi tiết, mục lục và đọc từng chương; chương VIP cần cookie tài khoản đã mua.",
+    "locale": "zh-CN",
+    "type": "comic",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.ac.qq.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập Tencent Comics (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

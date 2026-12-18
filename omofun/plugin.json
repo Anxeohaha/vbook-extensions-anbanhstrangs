@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "[OmoFun] Động Mạn",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.omofuns.com",
+    "description": "OmoFun (omofuns.com) - Anime Nhật, quốc mạn, kịch trường bản và đặc nhiếp, nhiều nguồn phát m3u8/MP4. Tab thể loại, tìm kiếm, chi tiết phim, danh sách tập và phát trực tiếp.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?(omofuns\\.com|233dm\\.com|211dm\\.com|agekkkk\\.com)/anime/[0-9a-f]{24}\\.html",
+    "type": "video",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "gen": "gen.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain (đổi khi site chuyển tên miền, vd https://cn.233dm.com)",
+      "default": "https://www.omofuns.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

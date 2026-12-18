@@ -1,0 +1,36 @@
+{
+  "config": {
+    "COOKIE": {
+      "default": "",
+      "format": "text",
+      "mode": "input",
+      "title": "Cookie đăng nhập iQIYI (tuỳ chọn, để đọc chương đã mua)"
+    },
+    "DOMAIN": {
+      "default": "https://wenxue.iqiyi.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Truyện chữ Ái Kỳ Nghệ Tiểu Thuyết (wenxue.iqiyi.com) chính thống. Thư viện nam tần, nữ tần, đô thị, huyền nghi, lịch sử, ngôn tình, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương trả phí chỉ xem trước nếu chưa đăng nhập mua.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[iQIYI] Ái Kỳ Nghệ Tiểu Thuyết",
+    "nsfw": false,
+    "regexp": "(https?://)?wenxue\\.iqiyi\\.com/book/detail-[A-Za-z0-9]+\\.html",
+    "source": "https://wenxue.iqiyi.com",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}
