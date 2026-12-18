@@ -1,6 +1,6 @@
 # vBook Extensions — anbanhstrangs
 
-Bộ plugin vBook (đã mã hoá) cho truyện chữ, manga, nghe sách và video Trung Quốc.
+Bộ plugin vBook cho truyện chữ, manga, nghe sách và video Trung Quốc.
 
 ## Thêm vào vBook
 
@@ -36,4 +36,4 @@ https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/
 | [QQ] Tencent Comics | comic | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. Trang chủ, bảng tăng vọt, thể loại, tìm kiếm, chi tiết, mục lục và đọc từng chương; chương VIP cần cookie tài khoản đã mua. |
 | [Zongheng] Tung Hoành | novel | v1 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. |
 
-Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua. Không chia sẻ cookie cho người khác.
+Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua.
