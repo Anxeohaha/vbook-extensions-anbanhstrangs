@@ -85,10 +85,10 @@
       "name": "[Fanqie] Phim Ngắn Direct",
       "author": "anbanhstrangs",
       "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-duanju-direct/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://hongguoduanju.com",
       "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-duanju-direct/icon.png",
-      "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon port từ nguồn Legado fqapp), dự phòng link phát qua api.vsaa.cn khi API trực tiếp bị giới hạn thiết bị ẩn danh. Ba kênh đoản kịch, mạn kịch, động mạn, tìm kiếm, chi tiết và xem từng tập.",
+      "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị riêng để lấy link phát, dự phòng api.vsaa.cn). Ba kênh đoản kịch, mạn kịch, động mạn, tìm kiếm, chi tiết và xem từng tập. Nếu bị giới hạn phát ẩn danh, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn.",
       "type": "video",
       "locale": "zh-CN"
     },
