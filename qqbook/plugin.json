@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[QQ]Book",
     "author": "anbanhstrangs",
-    "version": 11,
+    "version": 12,
     "source": "https://book.qq.com/",
     "regexp": "(https?://)?(www\\.)?book\\.qq\\.com/.+",
-    "description": "QQ阅读 (book.qq.com) - Truyện chữ Trung Quốc từ Tencent, lấy trực tiếp qua API. Bảng xếp hạng, thể loại, tìm kiếm, chi tiết truyện và đọc chương. Có bình luận độc giả nổi bật và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "QQ阅读 (book.qq.com) - Truyện chữ Trung Quốc từ Tencent, lấy trực tiếp qua API. Bảng xếp hạng, thể loại, tìm kiếm, chi tiết truyện và đọc chương. Có bong bóng bình luận đoạn văn trong chương, bình luận độc giả nổi bật và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "encrypt": true,

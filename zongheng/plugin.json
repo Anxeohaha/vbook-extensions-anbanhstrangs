@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Zongheng] Tung Hoành",
     "author": "anbanhstrangs",
-    "version": 2,
+    "version": 3,
     "source": "https://www.zongheng.com",
     "regexp": "(https?://)?(www\\.)?zongheng\\.com/(detail|book)/\\d+(\\.html)?/?",
-    "description": "Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. Có bình luận độc giả (khu thảo luận sách) và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. Có bình luận độc giả (khu thảo luận sách), bong bóng bình luận đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,
