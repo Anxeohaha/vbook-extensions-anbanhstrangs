@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Qidian] Khởi Điểm",
     "author": "anbanhstrangs",
-    "version": 4,
+    "version": 5,
     "source": "https://m.qidian.com",
     "regexp": "(https?://)?(www\\.|m\\.)?qidian\\.com/book/\\d+/?",
-    "description": "Tiểu thuyết Qidian / Khởi Điểm (m.qidian.com) qua dữ liệu SSR của bản di động. Bảng xếp hạng nguyệt phiếu, bán chạy, sách mới, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương; dán cookie đăng nhập vào cài đặt nguồn để đọc toàn văn chương VIP đã mua, có nút kiểm tra cookie còn sống hay không. Có bình luận độc giả từ thư hữu quyển (bản xem trước của trang di động) và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "Tiểu thuyết Qidian / Khởi Điểm (m.qidian.com) qua dữ liệu SSR của bản di động. Bảng xếp hạng nguyệt phiếu, bán chạy, sách mới, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương; dán cookie đăng nhập vào cài đặt nguồn để đọc toàn văn chương VIP đã mua, có nút kiểm tra cookie còn sống hay không. Có bình luận độc giả từ thư hữu quyển, bong bóng bình luận theo từng đoạn văn khi đọc chương và mục tác phẩm khác của cùng tác giả.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,
