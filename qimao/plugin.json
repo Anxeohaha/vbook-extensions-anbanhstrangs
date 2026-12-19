@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Qimao] Thất Miêu",
     "author": "anbanhstrangs",
-    "version": 1,
+    "version": 2,
     "source": "https://api-bc.wtzw.com",
     "regexp": "(https?://)?api-bc\\.wtzw\\.com/api/v4/book/detail\\?id=\\d+.*",
-    "description": "Truyện chữ Thất Miêu / Qimao (七猫小说) lấy trực tiếp API ứng dụng chính thức, ký MD5 và giải mã AES nội dung chương. Bảng xếp hạng nam nữ, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương miễn phí.",
+    "description": "Truyện chữ Thất Miêu / Qimao (七猫小说) lấy trực tiếp API ứng dụng chính thức, ký MD5 và giải mã AES nội dung chương. Bảng xếp hạng nam nữ, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương miễn phí. Có bình luận độc giả, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,

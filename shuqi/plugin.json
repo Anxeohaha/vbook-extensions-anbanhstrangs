@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Shuqi] Thư Kỳ",
     "author": "anbanhstrangs",
-    "version": 1,
+    "version": 2,
     "source": "https://www.shuqi.com",
     "regexp": "(https?://)?(www\\.)?shuqi\\.com/book/\\d+\\.html",
-    "description": "Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. Bảng xếp hạng nam tần, nữ tần, toàn trạm, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương kể cả chương VIP qua CDN.",
+    "description": "Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. Bảng xếp hạng nam tần, nữ tần, toàn trạm, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương kể cả chương VIP qua CDN. Có bình luận độc giả kèm trả lời và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,

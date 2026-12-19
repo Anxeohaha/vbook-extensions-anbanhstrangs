@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Readnovel] Hồng Tụ Thiêm Hương",
     "author": "anbanhstrangs",
-    "version": 1,
+    "version": 2,
     "source": "https://m.readnovel.com",
     "regexp": "(https?://)?(www\\.|m\\.)?readnovel\\.com/book/\\d+/?",
-    "description": "Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn.",
+    "description": "Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,

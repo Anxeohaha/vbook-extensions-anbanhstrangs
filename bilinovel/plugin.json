@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[Bilixs] Bili Tiểu Thuyết",
     "author": "anbanhstrangs",
-    "version": 2,
+    "version": 3,
     "source": "https://www.bilixs.net",
     "regexp": "(https?://)?(www\\.)?(bilixs\\.net|bilinovel\\.net|linovelib\\.com)/(book|novel)/\\d+\\.html",
-    "description": "Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được.",
+    "description": "Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,
