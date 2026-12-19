@@ -1,6 +1,6 @@
 # vBook Extensions — anbanhstrangs
 
-Bộ plugin vBook (đã mã hoá) cho truyện chữ, manga, nghe sách và video Trung Quốc.
+Bộ plugin vBook cho truyện chữ, manga, nghe sách và video Trung Quốc.
 
 ## Thêm vào vBook
 
@@ -37,4 +37,4 @@ https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/
 | [Zongheng] Tung Hoành | novel | v1 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. |
 | [Readnovel] Hồng Tụ Thiêm Hương | novel | v1 | Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn. |
 
-Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua. Không chia sẻ cookie cho người khác.
+Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua. 
