@@ -1,0 +1,44 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://api.shaoniandream.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    },
+    "PASSWORD": {
+      "default": "",
+      "format": "text",
+      "mode": "input",
+      "title": "Mật khẩu đăng nhập Thiếu Niên Mộng (tuỳ chọn)"
+    },
+    "PHONE": {
+      "default": "",
+      "format": "text",
+      "mode": "input",
+      "title": "Số điện thoại đăng nhập Thiếu Niên Mộng (tuỳ chọn, để đọc chương VIP đã mua)"
+    },
+    "delay": 300,
+    "thread_num": 2
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Tiểu thuyết Thiếu Niên Mộng / 少年梦阅读 (api.shaoniandream.com) qua API app chính thức. Tab mới cập nhật, trọng sinh, hệ thống, tổng mạn, mạt thế, tìm kiếm, chi tiết, mục lục theo quyển kèm đánh dấu chương VIP và đọc chương đầy đủ (kèm ảnh minh hoạ trong chương). Chương VIP chỉ xem trước khi chưa đăng nhập; điền số điện thoại và mật khẩu tài khoản Thiếu Niên Mộng vào cài đặt nguồn để đọc chương đã đăng ký mua. Máy chủ nguồn hay ngắt kết nối nên nguồn tự thử lại nhiều lần. Có bình luận độc giả ở trang chi tiết, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Shaonian] Thiếu Niên Mộng",
+    "nsfw": false,
+    "regexp": "(https?://)?api\\.shaoniandream\\.com/book/\\d+/?",
+    "source": "https://api.shaoniandream.com",
+    "type": "novel",
+    "version": 2
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}
