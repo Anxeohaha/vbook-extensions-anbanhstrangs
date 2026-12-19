@@ -239,7 +239,7 @@
             "name": "[书海阁] Thư Hải Các",
             "author": "anbanhstrangs",
             "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/shuhaige/plugin.zip",
-            "version": 4,
+            "version": 5,
             "source": "https://book.washai.net",
             "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/shuhaige/icon.png",
             "description": "Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. Bảng xếp hạng, 8 thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; plugin tự đăng ký khóa thiết bị và ký xác thực trình duyệt để lấy nội dung, chương VIP cần mua trên trang gốc. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
