@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[QQ] Sáng Thế Trung Văn",
     "author": "anbanhstrangs",
-    "version": 2,
+    "version": 3,
     "source": "https://m.chuangshi.qq.com",
     "regexp": "(https?://)?(www\\.|m\\.)?chuangshi\\.qq\\.com/detail/\\d+/?",
-    "description": "Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. Thể loại Huyền huyễn, Võ hiệp, Lịch sử, Du hí, Khoa huyễn, Khinh tiểu thuyết, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương; dán cookie đăng nhập QQ vào cài đặt nguồn để đọc chương đã mua. Có bình luận độc giả nổi bật và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. Thể loại Huyền huyễn, Võ hiệp, Lịch sử, Du hí, Khoa huyễn, Khinh tiểu thuyết, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương; dán cookie đăng nhập QQ vào cài đặt nguồn để đọc chương đã mua. Có bình luận độc giả nổi bật, bong bóng bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,

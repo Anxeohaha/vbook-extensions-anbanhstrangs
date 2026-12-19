@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[JJWXC] Tấn Giang Văn Học",
     "author": "anbanhstrangs",
-    "version": 2,
+    "version": 3,
     "source": "https://m.jjwxc.net",
     "regexp": "(https?://)?(app-cdn\\.|m\\.|www\\.)?jjwxc\\.net/(androidapi/novelbasicinfo\\?novelId=\\d+|book2/\\d+|onebook\\.php\\?novelid=\\d+)",
-    "description": "Tấn Giang Văn Học Thành (jjwxc.net) lấy trực tiếp API app Android chính thống. Ngôn tình, thuần ái, bách hợp, vô CP, huyền huyễn, đô thị, cổ đại, trọng sinh, tìm kiếm, chi tiết, mục lục và đọc chương; chương VIP cần token tài khoản đã mua dán vào cài đặt nguồn. Có bình luận độc giả chương mới nhất và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "Tấn Giang Văn Học Thành (jjwxc.net) lấy trực tiếp API app Android chính thống. Ngôn tình, thuần ái, bách hợp, vô CP, huyền huyễn, đô thị, cổ đại, trọng sinh, tìm kiếm, chi tiết, mục lục và đọc chương; chương VIP cần token tài khoản đã mua dán vào cài đặt nguồn. Có bình luận độc giả chương mới nhất, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,
