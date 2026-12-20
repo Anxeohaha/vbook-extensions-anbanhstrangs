@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "name": "[Liên Thành] 连城读书",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://h5.lc1001.com",
+    "regexp": "(https?://)?(h5\\.|www\\.)?(lc1001\\.com|lcread\\.com)/.*(bookid=|bookpage/)[^/]*",
+    "description": "Tiểu thuyết Liên Thành Độc Thư / 连城读书 (h5.lc1001.com), nguồn chính thống thiên về nữ tần, ngôn tình, đam mỹ và đồng nhân, có cả nam tần. Bảng xếp hạng nữ/nam/đam mỹ, thể loại, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương miễn phí; dán uID và token đăng nhập H5 vào cài đặt nguồn để đọc chương VIP đã mua. Có bình luận độc giả phân trang, tác phẩm khác của cùng tác giả và gợi ý sách liên quan ở trang chi tiết. Máy chủ nguồn phản hồi khá chậm, mỗi lần tải có thể mất vài giây đến vài chục giây.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://h5.lc1001.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "LC_UID": {
+      "title": "uID đăng nhập Liên Thành H5 (tuỳ chọn, để đọc chương VIP đã mua)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    },
+    "LC_TOKEN": {
+      "title": "Token đăng nhập Liên Thành H5 (tuỳ chọn, đi kèm uID ở trên)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

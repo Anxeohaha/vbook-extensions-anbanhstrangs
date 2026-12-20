@@ -1,0 +1,36 @@
+{
+  "config": {
+    "COOKIE": {
+      "default": "",
+      "format": "text",
+      "mode": "input",
+      "title": "Cookie đăng nhập SF (tuỳ chọn, để thử đọc chương VIP đã mua)"
+    },
+    "DOMAIN": {
+      "default": "https://book.sfacg.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Tiểu thuyết SF轻小说 / 菠萝包 (sfacg.com) qua API mini-program chính thức của site. Tab mới nhất theo thể loại (ma huyễn, huyền huyễn, cổ phong, khoa huyễn, vườn trường, đô thị, du hí, đồng nhân, huyền nghi), tìm kiếm, chi tiết, mục lục theo quyển và đọc chương miễn phí; chương VIP được đánh dấu khoá/trả phí trong mục lục, có ô dán cookie đăng nhập tuỳ chọn trong cài đặt nguồn để thử đọc chương VIP đã mua. Có bình luận độc giả và mục tác phẩm khác của cùng tác giả.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[SF] SF轻小说 / 菠萝包",
+    "nsfw": false,
+    "regexp": "(https?://)?(www\\.|m\\.|book\\.)?sfacg\\.com/(Novel/\\d+|b/\\d+)/?",
+    "source": "https://book.sfacg.com",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

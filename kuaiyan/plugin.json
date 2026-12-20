@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "http://www.xbotaodz.info",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Truyện chữ Khoái Nhãn Khán Thư / 快眼看书, port từ nguồn Legado 快眼看书 (xbotaodz.com và booksky.cc đều chuyển hướng sang xbotaodz.info, cùng một kho truyện; bản desktop được chọn vì mục lục đầy đủ ngay trên trang truyện). Tab bảng xếp hạng có phân trang, tab thể loại và truyện hoàn thành, tìm kiếm, chi tiết và đọc chương đầy đủ. Nguồn không có bình luận độc giả, bình luận theo đoạn văn hay danh sách tác phẩm cùng tác giả có dữ liệu thật nên không thêm các mục đó.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Kuaiyan] Khoái Nhãn Khán Thư (快眼看书)",
+    "nsfw": false,
+    "regexp": "(https?://)?((www|m)\\.)?(xbotaodz\\.(com|info)|booksky\\.cc)/\\d+\\.html",
+    "source": "http://www.xbotaodz.info",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://m.cread.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Truyện chữ Trung Văn Thư Thành / Cread (中文书城) lấy trực tiếp API ứng dụng Miễn Phí Truy Thư chính thức. Thể loại nam tần, nữ tần và sách xuất bản, tìm kiếm, chi tiết, mục lục theo quyển và đọc chương; chương VIP được nền tảng trợ giá nên đọc miễn phí không cần đăng nhập. Có mục tác phẩm khác của cùng tác giả và truyện mọi người đang xem.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Cread] Trung Văn Thư Thành",
+    "nsfw": false,
+    "regexp": "(https?://)?m\\.cread\\.com/book/\\d+(\\.html)?/?",
+    "source": "https://m.cread.com",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

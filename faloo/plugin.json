@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "[Faloo] Phi Lô (飞卢小说)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "http://b.faloo.com",
+    "regexp": "(https?://)?(b|tongren)\\.faloo\\.com/(book/)?\\d+\\.html",
+    "description": "Truyện chữ Phi Lô / 飞卢小说网 (b.faloo.com, kho chính của nguồn Legado tongren.faloo.com): tab đồng nhân và các thể loại, hoàn bản, miễn phí, VIP, tìm kiếm theo tên truyện (mã GB2312), chi tiết, mục lục đầy đủ ngay trên trang truyện với chương VIP được đánh dấu khóa/trả phí, đọc chương miễn phí trực tiếp. Có bình luận độc giả (thư bình) phân trang và mục tác phẩm khác của cùng tác giả; nguồn không có bình luận theo đoạn văn. Chương VIP cần cookie đăng nhập Faloo đã đăng ký chương, điền vào cài đặt COOKIE trên thiết bị.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "http://b.faloo.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập Faloo (đọc chương VIP đã đăng ký)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
