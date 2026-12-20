@@ -2,10 +2,10 @@
   "metadata": {
     "name": "[书海阁] Thư Hải Các",
     "author": "anbanhstrangs",
-    "version": 7,
+    "version": 8,
     "source": "https://book.washai.net",
     "regexp": "(https?://)?(www\\.)?book\\.washai\\.net/book/\\d+\\.html",
-    "description": "Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. Bảng xếp hạng, 8 thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; plugin tự đăng ký khóa thiết bị và ký xác thực trình duyệt để lấy nội dung, chương VIP cần mua trên trang gốc. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+    "description": "Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. Bảng xếp hạng, 8 thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; plugin tự đăng ký khóa thiết bị và ký xác thực trình duyệt để lấy nội dung, khi bị giới hạn sẽ tự đọc qua trình duyệt ẩn trong app. Chương VIP cần mua trên trang gốc. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
     "locale": "zh-CN",
     "type": "novel",
     "nsfw": false,
