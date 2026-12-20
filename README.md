@@ -14,7 +14,6 @@ https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
-| [QQ]Book | novel | v12 | QQ阅读 (book.qq.com) - Truyện chữ Trung Quốc từ Tencent, lấy trực tiếp qua API. Bảng xếp hạng, thể loại, tìm kiếm, chi tiết truyện và đọc chương. Có bong bóng bình luận đoạn văn trong chương, bình luận độc giả nổi bật và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
 | [Banshanren] Ban Sơn Nhân | novel | v2 | 搬山人小说网 (banshanren.org) - Truyện chữ Trung Quốc đọc miễn phí, có tab mới cập nhật, mới lên sóng, nhân khí, bảng xếp hạng và thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Nội dung người lớn. |
 | [Baozi] Bánh Bao Manga | comic | v1 | Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. |
 | [Bilixs] Bili Tiểu Thuyết | novel | v3 | Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được. |
