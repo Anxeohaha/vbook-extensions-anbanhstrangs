@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Wuji] Vô Cực Thư Viện",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "http://m.wjzxchina.com",
+    "description": "无极书院 (m.wjzxchina.com) - Truyện chữ Trung Quốc đọc miễn phí, có tab thể loại huyền huyễn, tiên hiệp, đô thị, khoa huyễn, ngôn tình, du hí, nhị thứ nguyên, linh dị, lịch sử, thư khố, truyện hoàn bản và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Có mục truyện liên quan ở trang chi tiết; site không có bình luận độc giả hay tác phẩm cùng tác giả.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?m\\.wjzxchina\\.com/wuji/\\d+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "http://m.wjzxchina.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

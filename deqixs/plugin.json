@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Deqixs] Đắc Kỳ (得奇小说)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.deqixss.com",
+    "regexp": "(https?://)?(www\\.)?deqixs+\\.(cc|co|com)/(books|index)/\\d+/?",
+    "description": "Truyện chữ Đắc Kỳ / 得奇小说网, port từ nguồn Legado 得奇小说 (deqixs.co đã chết, deqixs.cc chuyển hướng sang deqixss.com). Tab thể loại và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ ngay trên trang truyện và đọc chương qua API token của trang. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.deqixss.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

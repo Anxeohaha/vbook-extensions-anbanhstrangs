@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://www.alicesw.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "爱丽丝书屋 (alicesw.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí qua API chính thức của site, có tab mới cập nhật, đọc nhiều, yêu thích và các thể loại đô thị, huyền huyễn, xuyên việt, hệ thống..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương trả phí cần mua trên web). Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Alicesw] Ái Lệ Ti Thư Ốc",
+    "nsfw": true,
+    "regexp": "(https?://)?(www\\.)?alicesw\\.com/books/\\d+/?",
+    "source": "https://www.alicesw.com",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

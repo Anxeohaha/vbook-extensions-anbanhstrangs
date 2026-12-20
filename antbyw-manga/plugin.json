@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://www.antbyw.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Truyện tranh 漫画搬运 / ant搬运网 (antbyw.com): manga Nhật theo thể loại (nhiệt huyết, mạo hiểm, ma huyễn, hài hước...), tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Antbyw] 漫画搬运 Manga",
+    "nsfw": false,
+    "regexp": "(https?://)?(www\\.)?antbyw\\.com/plugin\\.php\\?id=jameson_manhua(&c=index)?&a=bofang&kuid=\\d+",
+    "source": "https://www.antbyw.com",
+    "type": "comic",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

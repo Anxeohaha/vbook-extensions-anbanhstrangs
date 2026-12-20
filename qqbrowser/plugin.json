@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[QQ] QQ Browser (QQ浏览器)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://novel.html5.qq.com",
+    "regexp": "(https?://)?(novel|bookshelf)\\.html5\\.qq\\.com/qbread/api/novel/(bookInfo\\?resourceId|intro-info\\?bookid)=\\d+.*",
+    "description": "Truyện chữ QQ Browser / QQ浏览器小说 (novel.html5.qq.com), gộp hai nguồn Legado QQ浏览器 và QQ浏览器-完整分类-v7: 22 tab xếp hạng nam nữ, thuần ái và truyện ngắn, tìm kiếm gộp QQ Browser với QQ Đọc và tự khử trùng, chi tiết, mục lục đầy đủ và đọc chương qua API quảng cáo miễn phí của QQ. Có bình luận độc giả, bong bóng bình luận theo đoạn văn và mục tác phẩm khác của cùng tác giả qua hệ thống QQ Đọc dùng chung mã truyện.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://novel.html5.qq.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

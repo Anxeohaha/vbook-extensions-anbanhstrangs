@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Pinshuzhai] Phẩm Thư Trai",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.pinshuzhai.com",
+    "description": "品书斋 (pinshuzhai.com) - Sách xuất bản và truyện chữ Trung Quốc đọc miễn phí, chủ yếu văn học Trung Quốc/thế giới, kinh điển danh trứ, huyền nghi, tản văn, truyền ký, kèm mục võng lạc tiểu thuyết theo thể loại. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Site tải khá chậm, có lúc đứt kết nối, thử lại sau ít phút. Site không có bình luận độc giả hay tác phẩm cùng tác giả.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?pinshuzhai\\.com/book/\\d+\\.html",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.pinshuzhai.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

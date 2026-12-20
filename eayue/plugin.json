@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://book.eayue.com",
+      "format": "text",
+      "mode": "input",
+      "title": "Domain"
+    }
+  },
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "宜搜小说 (book.eayue.com) - Truyện chữ Trung Quốc, có tab thể loại huyền huyễn, đô thị, võ hiệp tiên hiệp, ngôn tình..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương miễn phí (chương thu phí cần tài khoản VIP của site). Có mục tác phẩm khác của cùng tác giả và truyện đề cử ở trang chi tiết; site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+    "encrypt": true,
+    "locale": "zh-CN",
+    "name": "[Eayue] Thần Ma - Nghi Sưu Tiểu Thuyết",
+    "nsfw": false,
+    "regexp": "(https?://)?book\\.eayue\\.com/ta/novel\\.m\\?.*",
+    "source": "https://book.eayue.com",
+    "type": "novel",
+    "version": 1
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}

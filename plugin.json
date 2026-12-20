@@ -256,6 +256,94 @@
             "description": "Tiểu thuyết Thiếu Niên Mộng / 少年梦阅读 (api.shaoniandream.com) qua API app chính thức. Tab mới cập nhật, trọng sinh, hệ thống, tổng mạn, mạt thế, tìm kiếm, chi tiết, mục lục theo quyển kèm đánh dấu chương VIP và đọc chương đầy đủ (kèm ảnh minh hoạ trong chương). Chương VIP chỉ xem trước khi chưa đăng nhập; điền số điện thoại và mật khẩu tài khoản Thiếu Niên Mộng vào cài đặt nguồn để đọc chương đã đăng ký mua. Máy chủ nguồn hay ngắt kết nối nên nguồn tự thử lại nhiều lần. Có bình luận độc giả ở trang chi tiết, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả.",
             "type": "novel",
             "locale": "zh-CN"
+        },
+        {
+            "name": "[QQ] QQ Browser (QQ浏览器)",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/qqbrowser/plugin.zip",
+            "version": 1,
+            "source": "https://novel.html5.qq.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/qqbrowser/icon.png",
+            "description": "Truyện chữ QQ Browser / QQ浏览器小说 (novel.html5.qq.com), gộp hai nguồn Legado QQ浏览器 và QQ浏览器-完整分类-v7: 22 tab xếp hạng nam nữ, thuần ái và truyện ngắn, tìm kiếm gộp QQ Browser với QQ Đọc và tự khử trùng, chi tiết, mục lục đầy đủ và đọc chương qua API quảng cáo miễn phí của QQ. Có bình luận độc giả, bong bóng bình luận theo đoạn văn và mục tác phẩm khác của cùng tác giả qua hệ thống QQ Đọc dùng chung mã truyện.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Deqixs] Đắc Kỳ (得奇小说)",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/deqixs/plugin.zip",
+            "version": 1,
+            "source": "https://www.deqixss.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/deqixs/icon.png",
+            "description": "Truyện chữ Đắc Kỳ / 得奇小说网, port từ nguồn Legado 得奇小说 (deqixs.co đã chết, deqixs.cc chuyển hướng sang deqixss.com). Tab thể loại và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ ngay trên trang truyện và đọc chương qua API token của trang. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Alicesw] Ái Lệ Ti Thư Ốc",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/alicesw/plugin.zip",
+            "version": 1,
+            "source": "https://www.alicesw.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/alicesw/icon.png",
+            "description": "爱丽丝书屋 (alicesw.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí qua API chính thức của site, có tab mới cập nhật, đọc nhiều, yêu thích và các thể loại đô thị, huyền huyễn, xuyên việt, hệ thống..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương trả phí cần mua trên web). Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Eayue] Thần Ma - Nghi Sưu Tiểu Thuyết",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/eayue/plugin.zip",
+            "version": 1,
+            "source": "https://book.eayue.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/eayue/icon.png",
+            "description": "宜搜小说 (book.eayue.com) - Truyện chữ Trung Quốc, có tab thể loại huyền huyễn, đô thị, võ hiệp tiên hiệp, ngôn tình..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương miễn phí (chương thu phí cần tài khoản VIP của site). Có mục tác phẩm khác của cùng tác giả và truyện đề cử ở trang chi tiết; site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Wuji] Vô Cực Thư Viện",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/wujishuyuan/plugin.zip",
+            "version": 1,
+            "source": "http://m.wjzxchina.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/wujishuyuan/icon.png",
+            "description": "无极书院 (m.wjzxchina.com) - Truyện chữ Trung Quốc đọc miễn phí, có tab thể loại huyền huyễn, tiên hiệp, đô thị, khoa huyễn, ngôn tình, du hí, nhị thứ nguyên, linh dị, lịch sử, thư khố, truyện hoàn bản và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Có mục truyện liên quan ở trang chi tiết; site không có bình luận độc giả hay tác phẩm cùng tác giả.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Pinshuzhai] Phẩm Thư Trai",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/pinshuzhai/plugin.zip",
+            "version": 1,
+            "source": "https://www.pinshuzhai.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/pinshuzhai/icon.png",
+            "description": "品书斋 (pinshuzhai.com) - Sách xuất bản và truyện chữ Trung Quốc đọc miễn phí, chủ yếu văn học Trung Quốc/thế giới, kinh điển danh trứ, huyền nghi, tản văn, truyền ký, kèm mục võng lạc tiểu thuyết theo thể loại. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Site tải khá chậm, có lúc đứt kết nối, thử lại sau ít phút. Site không có bình luận độc giả hay tác phẩm cùng tác giả.",
+            "type": "novel",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Antbyw] 漫画搬运 Manga",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/antbyw-manga/plugin.zip",
+            "version": 1,
+            "source": "https://www.antbyw.com",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/antbyw-manga/icon.png",
+            "description": "Truyện tranh 漫画搬运 / ant搬运网 (antbyw.com): manga Nhật theo thể loại (nhiệt huyết, mạo hiểm, ma huyễn, hài hước...), tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
+            "type": "comic",
+            "locale": "zh-CN"
+        },
+        {
+            "name": "[Nnmh] 楠楠漫画",
+            "author": "anbanhstrangs",
+            "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnmh-manga/plugin.zip",
+            "version": 1,
+            "source": "https://www.nnmh.app",
+            "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnmh-manga/icon.png",
+            "description": "Truyện tranh 楠楠漫画 (nnmh.app): manhwa Hàn và đam mỹ cập nhật mới, nhân khí, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn.",
+            "type": "comic",
+            "locale": "zh-CN"
         }
     ]
 }

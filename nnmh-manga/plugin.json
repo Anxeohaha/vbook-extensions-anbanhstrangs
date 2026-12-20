@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Nnmh] 楠楠漫画",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.nnmh.app",
+    "description": "Truyện tranh 楠楠漫画 (nnmh.app): manhwa Hàn và đam mỹ cập nhật mới, nhân khí, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.|guiwb\\.|u\\.)?(nnmh\\.(app|info|cc|me))/home/book/index/id/\\d+/?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.nnmh.app",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
