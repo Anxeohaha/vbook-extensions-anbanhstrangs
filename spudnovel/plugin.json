@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[SpudNovel] Thổ Đậu Tiểu Thuyết Võng",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://spudnovel.com",
+    "description": "土豆小说网 (spudnovel.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab thể loại đô thị, huyền huyễn, ngôn tình, chủng điền..., tìm kiếm, chi tiết, mục lục đầy đủ theo quyển và đọc chương. Có tác phẩm khác của cùng tác giả và bình luận độc giả khi truyện có bình luận; site không có bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?spudnovel\\.com/site/detail\\?id=\\d+",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://spudnovel.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

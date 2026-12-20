@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Lanhaisou] Lam Hải Sưu Thư",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.bookseek2027.com",
+    "description": "蓝海搜书 (lanlanbo.com đã chuyển sang bookseek2027.com) - Tìm kiếm truyện chữ Trung Quốc 18+ theo từ khóa/thể loại, chi tiết và mục lục lấy từ nguồn đọc liên kết, đọc chương đầy đủ. Có tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn; bìa thường là ảnh mặc định của site.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?bookseek2027\\.com/book/\\d+/?",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.bookseek2027.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

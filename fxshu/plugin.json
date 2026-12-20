@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Fxshu] Hủ Tiểu Thuyết",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://fxshu.org",
+    "description": "腐小说 (fxshu.org) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab hiện đại, cổ đại, xuyên việt, kỳ huyễn, võng du, đồng nhân, bách hợp, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có ảnh bìa và không có bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?fxshu\\.org/\\w+/\\d+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://fxshu.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

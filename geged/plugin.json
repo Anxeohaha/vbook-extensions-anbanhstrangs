@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Geged] Cách Cách Đảng",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.geged.org",
+    "description": "格格党 (geged.org) - Truyện chữ Trung Quốc đọc miễn phí theo thể loại huyền huyễn, võ hiệp, đô thị, lịch sử, khoa học, game, nữ sinh. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ, đọc chương (tự ghép các trang trong chương) và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?geged\\.org/shu/\\d+/?",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.geged.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

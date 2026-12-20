@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Ik8] Ái Khán Ba",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://ik8.net",
+    "description": "爱看吧 (ik8.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab trường thiên, tổng hợp, võ hiệp, đô thị, huyền huyễn, nữ sinh, hiện đại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương qua API của site (site phản hồi chậm, chương có thể mất 10-30 giây). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?ik8\\.net/book\\d+/?",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://ik8.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

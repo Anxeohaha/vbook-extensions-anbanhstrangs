@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Quduwx] Khứ Độc Thư",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "http://www.quduwx.net",
+    "description": "去读书 (quduwx.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab miễn phí, VIP và các thể loại huyền huyễn, võ hiệp, đô thị, lịch sử..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương VIP có thể cần mua trên web). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?quduwx\\.net/book/info/\\d+/\\d+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "http://www.quduwx.net",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

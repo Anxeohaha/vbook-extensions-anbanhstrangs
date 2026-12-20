@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "[03Banzhu] Đệ Nhất Bản Chủ",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.03banzhu.cc",
+    "description": "第一版主网 (m.03banzhu.cc) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab mới cập nhật, nhân khí, sách mới, số chữ và toàn bản, tìm kiếm, chi tiết, mục lục đầy đủ (kể cả truyện dài nhiều trang mục lục), đọc chương và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?m\\.03banzhu\\.cc/list/\\d+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.03banzhu.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
