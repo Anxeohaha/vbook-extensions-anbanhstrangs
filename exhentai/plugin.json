@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "name": "[ExHentai] ExHentai",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://exhentai.org",
+    "description": "ExHentai (exhentai.org): tab mới nhất, phổ biến, Doujinshi, Manga, Artist CG, Game CG, Image Set, Cosplay, Asian Porn, Non-H, Western, Misc. Tìm kiếm theo từ khóa/tag, chi tiết, mục lục theo cụm 20 trang và đọc ảnh gốc từng trang. Không có Cookie thì tự dùng bản công khai e-hentai.org; dán Cookie đăng nhập (ipb_member_id + ipb_pass_hash) trong cài đặt nguồn để vào exhentai.org đầy đủ. Nội dung người lớn.",
+    "locale": "en",
+    "regexp": "(https?://)?(exhentai|e-hentai)\\.org/g/\\d+/[0-9a-f]+/?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "gen": "gen.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain (https://exhentai.org, hoặc https://e-hentai.org nếu không có Cookie)",
+      "default": "https://exhentai.org",
+      "mode": "input",
+      "format": "text"
+    },
+    "COOKIE": {
+      "title": "Cookie đăng nhập ExHentai (ipb_member_id=...; ipb_pass_hash=...; để trống thì dùng e-hentai.org công khai)",
+      "default": "",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

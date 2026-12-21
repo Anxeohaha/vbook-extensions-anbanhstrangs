@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Kxmanhua] 开心看漫画",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://kxmanhua.com",
+    "description": "Truyện tranh 18+ 开心看漫画 (kxmanhua.com): tab tất cả, truyện 3D, manhwa Hàn, manga Nhật, người thật, đam mỹ BL, đã hoàn thành, đang ra, mới cập nhật, mới lên kệ và bảng xếp hạng, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn; một số truyện cũ ảnh trống ở nguồn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?([^/]+\\.)?kxmanhua\\.com/manga/\\d+/?",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://kxmanhua.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[KKAV] KKAV Tiểu Thuyết",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.58ztmp.com",
+    "description": "KKAV (78tdzj.com, domain thật đổi theo ngày, hiện www.58ztmp.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí toàn văn một chương, có tab đô thị kích tình, gia đình loạn luân, nhân thê trao đổi, học đường xuân sắc và tìm kiếm theo tiêu đề trong các truyện mới. Plugin tự dò domain mới từ trang phát hành khi domain cũ chết, cũng đổi được ở mục Domain. Site không có ảnh bìa, tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?[^/]+/htm/novel[1-4]/\\d+\\.htm",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.58ztmp.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

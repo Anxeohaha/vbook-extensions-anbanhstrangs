@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Icu] Hoàng Khu Tiểu Thuyết",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://ztopaq7zrz.hq555.icu:1678",
+    "description": "Icu/Hoàng Khu (hq555.icu, trang vĩnh viễn huangqu.top) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab đô thị, học đường, nhân thê, loạn luân, xuyên việt, tu tiên, chức trường, hương thôn, tìm kiếm theo từ khoá, chi tiết, mục lục và đọc chương đầy đủ. Domain hay đổi, đổi được ở mục Domain khi lấy địa chỉ mới từ huangqu.top. Site không có tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?[^/]+/xs_ls/\\d+",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://ztopaq7zrz.hq555.icu:1678",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

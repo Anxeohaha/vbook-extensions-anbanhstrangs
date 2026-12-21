@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "[ManwaWeb] Mạn Oa Truyện Tranh Web",
+    "author": "anbanhstrangs",
+    "version": 4,
+    "source": "https://www.manwacx.cc",
+    "description": "Mạn Oa truyện tranh bản web (manwacx.cc, host chuyển hướng từ manwaai.cc): tab mới cập nhật/mới/hot và thể loại, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Đổi Domain trong cài đặt nếu line chết. Nội dung người lớn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?manwa[a-z]+\\.cc/comic/\\d+",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "gen": "gen.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain (đổi line khi chết)",
+      "default": "https://www.manwacx.cc",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "[Fuwenge] Hủ Văn Các",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.fuwenge.com",
+    "description": "腐文阁 (m.fuwenge.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab học đường, đô thị, cổ đại, lãng mạn, đam mỹ, bách hợp, đồng nhân, kỳ huyễn, võng du, khoa huyễn, kinh dị, trinh thám, võ hiệp, lịch sử, xuyên việt, tổng hợp, tìm kiếm theo tên/tác giả, mục lục phân trang đầy đủ và đọc chương. Có tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bình luận độc giả và không có bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.|m\\.)?fuwenge\\.com/book/\\d+\\.html",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.fuwenge.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

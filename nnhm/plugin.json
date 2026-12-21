@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Nnhm] 鸟鸟韩漫",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://nnhm91.com",
+    "description": "Truyện tranh 18+ 鸟鸟韩漫 (nnhm91.com): tab mới cập nhật, truyện mới, đề cử, top ngày/tuần/tháng/tổng, tất cả, đã hoàn thành, đang ra, hot nhất và nhiều thể loại manhwa Hàn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương (có host ảnh dự phòng). Nội dung người lớn, miễn phí.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?([^/]+\\.)?nnhm\\d+\\.com/comic/[^/]+\\.html",
+    "type": "comic",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://nnhm91.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

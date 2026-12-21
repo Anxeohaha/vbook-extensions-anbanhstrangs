@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Cool18] Cấm Kỵ Thư Ốc",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.cool18.com",
+    "description": "禁忌书屋 Cool18 (cool18.com/bbs4) - Truyện chữ 18+ dạng bài diễn đàn, có tab tinh hoa, nguyên sang và các thể loại đô thị, học đường, cổ phong, huyền huyễn, luân lý..., tìm kiếm theo từ khoá/tác giả, mục lục gồm bài chính và chương tiếp nối, đọc nội dung đầy đủ. Có bình luận độc giả và bài khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?cool18\\.com/bbs4/index\\.php\\?app=forum&act=threadview&tid=\\d+",
+    "type": "novel",
+    "nsfw": true,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.cool18.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
