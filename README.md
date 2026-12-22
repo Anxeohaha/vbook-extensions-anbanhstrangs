@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/
 
 Mục lục theo loại (không gồm plugin 18+):
 
-- Truyện chữ: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/novel.json`
-- Manga: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manga.json`
-- Video: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/video.json`
+- Truyện chữ: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/novel_extension.json`
+- Manga: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manga_extension.json`
+- Video: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/video_extension.json`
 
 ## Danh sách plugin
 
