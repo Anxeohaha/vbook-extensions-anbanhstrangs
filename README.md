@@ -10,6 +10,12 @@ Thêm địa chỉ mục lục sau vào mục kho plugin của vBook:
 https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/plugin.json
 ```
 
+Mục lục theo loại (không gồm plugin 18+):
+
+- Truyện chữ: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/novel.json`
+- Manga: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manga.json`
+- Video: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/video.json`
+
 ## Danh sách plugin
 
 | Plugin | Loại | Phiên bản | Mô tả |
