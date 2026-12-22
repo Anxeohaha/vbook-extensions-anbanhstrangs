@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Xiaoxiaoshuo8] Thiên Bạch Vũ (千白羽)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.xiaoxiaoshuo8.com",
+    "description": "千白羽轻小说交流站 Thiên Bạch Vũ (xiaoxiaoshuo8.com) - Truyện chữ khinh tiểu thuyết Trung Quốc, tab toàn bộ truyện, xếp hạng và 6 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục đầy đủ theo quyển và đọc chương miễn phí đến chương mới nhất. Có gợi ý đọc thêm và tác phẩm khác của cùng tác giả; site không có bình luận độc giả và bong bóng bình luận theo đoạn. Site đôi lúc tải chậm.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.|m\\.)?xiaoxiaoshuo8\\.com/0_\\d+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.xiaoxiaoshuo8.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

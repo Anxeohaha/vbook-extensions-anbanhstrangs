@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Yeban] Dạ Bạn Thư Ốc",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.yybsw.com",
+    "description": "夜伴书屋 Dạ Bạn Thư Ốc (www.yybsw.com, host phụ trong nguồn Legado vì địa chỉ IP 38.34.172.127 đã không còn trỏ tới site) - Truyện chữ Trung Quốc đọc miễn phí. Tab 9 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục đầy đủ và đọc chương. Có gợi ý tác phẩm khác của cùng tác giả và sách hay đề cử; site không có bình luận độc giả và bong bóng bình luận theo đoạn.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.)?yybsw\\.com/book/[^/]+/?",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.yybsw.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

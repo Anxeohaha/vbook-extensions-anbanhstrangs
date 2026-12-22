@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Aijjxs] Cửu Cửu Tiểu Thuyết (久久小说网)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.ijjjxsw.com",
+    "regexp": "(https?://)?(www\\.)?(aijjxs|ijjjxsw)\\.com/txt/\\d+\\.html",
+    "description": "Truyện chữ Cửu Cửu Tiểu Thuyết / 久久小说网 (aijjxs.com đã chuyển sang ijjjxsw.com), kho truyện hoàn thành miễn phí toàn văn, port từ nguồn Legado 久久小说网. Tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương đầy đủ tới chương cuối. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.ijjjxsw.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

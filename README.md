@@ -19,7 +19,7 @@ Mục lục theo loại
 
 ## Danh sách plugin
 
-### Truyện chữ (22)
+### Truyện chữ (29)
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
@@ -45,6 +45,13 @@ Mục lục theo loại
 | [Liên Thành] 连城读书 | Truyện chữ | v1 | Tiểu thuyết Liên Thành Độc Thư / 连城读书 (h5.lc1001.com), nguồn chính thống thiên về nữ tần, ngôn tình, đam mỹ và đồng nhân, có cả nam tần. |
 | [Cread] Trung Văn Thư Thành | Truyện chữ | v1 | Truyện chữ Trung Văn Thư Thành / Cread (中文书城) lấy trực tiếp API ứng dụng Miễn Phí Truy Thư chính thức. |
 | [Kuaiyan] Khoái Nhãn Khán Thư (快眼看书) | Truyện chữ | v1 | Truyện chữ Khoái Nhãn Khán Thư, mục lục đầy đủ và đọc chương đầy đủ. |
+| [Yeban] Dạ Bạn Thư Ốc | Truyện chữ | v1 | Truyện chữ Dạ Bạn Thư Ốc / 夜伴书屋 (yybsw.com) đọc miễn phí, có cùng tác giả. |
+| [Ihuaben] Thoại Bản Tiểu Thuyết (话本小说) | Truyện chữ | v1 | Truyện chữ Thoại Bản Tiểu Thuyết / 话本小说 (ihuaben.com), có bình luận, bong bóng đoạn văn và cùng tác giả. |
+| [Bailushuyuan] Bạch Lộc Thư Viện (白鹿书院) | Truyện chữ | v1 | Thư viện tiểu thuyết kinh điển Bạch Lộc Thư Viện / 白鹿书院 (s.bailushuyuan.org) đọc toàn văn miễn phí. |
+| [Aijjxs] Cửu Cửu Tiểu Thuyết (久久小说网) | Truyện chữ | v1 | Truyện chữ Cửu Cửu Tiểu Thuyết / 久久小说网 (ijjjxsw.com), kho truyện hoàn thành đọc toàn văn miễn phí. |
+| [Fushuw] Phúc Thư Võng (福书网) | Truyện chữ | v1 | Truyện chữ Phúc Thư Võng / 福书网 (m.fushuw.org) đã hoàn kết, có bình luận và cùng tác giả. |
+| [Xiaoxiaoshuo8] Thiên Bạch Vũ (千白羽) | Truyện chữ | v1 | Khinh tiểu thuyết Thiên Bạch Vũ / 千白羽 (xiaoxiaoshuo8.com) đọc miễn phí; site đôi lúc tải chậm. |
+| [Wcshuba] Vô Sai Thư Ba (無錯書吧) | Truyện chữ | v1 | Truyện chữ phồn thể Vô Sai Thư Ba / 無錯書吧 (wcshuba.com) đọc miễn phí, có cùng tác giả. |
 
 ### Manga (7)
 

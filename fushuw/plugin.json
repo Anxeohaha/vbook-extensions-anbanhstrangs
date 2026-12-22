@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Fushuw] Phúc Thư Võng (福书网)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://m.fushuw.org",
+    "description": "福书网 Phúc Thư Võng (m.fushuw.org) - Truyện chữ đam mỹ/BL, GL và vô CP đã hoàn kết, tab đề cử, bảng xếp hạng và 9 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục theo trang và đọc toàn văn miễn phí đến trang cuối. Có bình luận độc giả và tác phẩm khác của cùng tác giả; site không có bong bóng bình luận theo đoạn và không có ảnh bìa trong danh sách.",
+    "locale": "zh-CN",
+    "regexp": "(https?://)?(www\\.|m\\.)?fushuw\\.org/[a-zA-Z]+/\\d+(_\\d+)?\\.html",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://m.fushuw.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

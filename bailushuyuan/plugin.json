@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "[Bailushuyuan] Bạch Lộc Thư Viện (白鹿书院)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://s.bailushuyuan.org",
+    "regexp": "(https?://)?s\\.bailushuyuan\\.org/[^/]+/?",
+    "description": "Truyện chữ Bạch Lộc Thư Viện / 白鹿书院公益图书馆 (s.bailushuyuan.org), thư viện tiểu thuyết kinh điển miễn phí toàn văn, port từ nguồn Legado 白鹿书院. Tab tác giả nổi tiếng và thể loại, tìm kiếm theo tên truyện hoặc tác giả, chi tiết, mục lục và đọc chương đầy đủ. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+    "locale": "zh-CN",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://s.bailushuyuan.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

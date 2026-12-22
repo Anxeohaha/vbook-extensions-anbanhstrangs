@@ -245,6 +245,83 @@
       "description": "Truyện chữ Khoái Nhãn Khán Thư / 快眼看书, port từ nguồn Legado 快眼看书 (xbotaodz.com và booksky.cc đều chuyển hướng sang xbotaodz.info, cùng một kho truyện; bản desktop được chọn vì mục lục đầy đủ ngay trên trang truyện). Tab bảng xếp hạng có phân trang, tab thể loại và truyện hoàn thành, tìm kiếm, chi tiết và đọc chương đầy đủ. Nguồn không có bình luận độc giả, bình luận theo đoạn văn hay danh sách tác phẩm cùng tác giả có dữ liệu thật nên không thêm các mục đó.",
       "type": "novel",
       "locale": "zh-CN"
+    },
+    {
+      "name": "[Yeban] Dạ Bạn Thư Ốc",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/yeban/plugin.zip",
+      "version": 1,
+      "source": "https://www.yybsw.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/yeban/icon.png",
+      "description": "夜伴书屋 Dạ Bạn Thư Ốc (www.yybsw.com, host phụ trong nguồn Legado vì địa chỉ IP 38.34.172.127 đã không còn trỏ tới site) - Truyện chữ Trung Quốc đọc miễn phí. Tab 9 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục đầy đủ và đọc chương. Có gợi ý tác phẩm khác của cùng tác giả và sách hay đề cử; site không có bình luận độc giả và bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Ihuaben] Thoại Bản Tiểu Thuyết (话本小说)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/ihuaben/plugin.zip",
+      "version": 1,
+      "source": "https://www.ihuaben.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/ihuaben/icon.png",
+      "description": "Truyện chữ Thoại Bản Tiểu Thuyết / 话本小说 (ihuaben.com), đồng nhân và nguyên tác miễn phí, port từ nguồn Legado 话本小说. Tab bảng xếp hạng lượt đọc, bình luận, sưu tầm và sách mới, tìm kiếm, chi tiết, mục lục và đọc chương đầy đủ. Có bình luận độc giả, bong bóng bình luận theo đoạn văn và mục tác phẩm khác của cùng tác giả.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Bailushuyuan] Bạch Lộc Thư Viện (白鹿书院)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/bailushuyuan/plugin.zip",
+      "version": 1,
+      "source": "https://s.bailushuyuan.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/bailushuyuan/icon.png",
+      "description": "Truyện chữ Bạch Lộc Thư Viện / 白鹿书院公益图书馆 (s.bailushuyuan.org), thư viện tiểu thuyết kinh điển miễn phí toàn văn, port từ nguồn Legado 白鹿书院. Tab tác giả nổi tiếng và thể loại, tìm kiếm theo tên truyện hoặc tác giả, chi tiết, mục lục và đọc chương đầy đủ. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Aijjxs] Cửu Cửu Tiểu Thuyết (久久小说网)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/aijjxs/plugin.zip",
+      "version": 1,
+      "source": "https://www.ijjjxsw.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/aijjxs/icon.png",
+      "description": "Truyện chữ Cửu Cửu Tiểu Thuyết / 久久小说网 (aijjxs.com đã chuyển sang ijjjxsw.com), kho truyện hoàn thành miễn phí toàn văn, port từ nguồn Legado 久久小说网. Tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương đầy đủ tới chương cuối. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Fushuw] Phúc Thư Võng (福书网)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fushuw/plugin.zip",
+      "version": 1,
+      "source": "https://m.fushuw.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fushuw/icon.png",
+      "description": "福书网 Phúc Thư Võng (m.fushuw.org) - Truyện chữ đam mỹ/BL, GL và vô CP đã hoàn kết, tab đề cử, bảng xếp hạng và 9 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục theo trang và đọc toàn văn miễn phí đến trang cuối. Có bình luận độc giả và tác phẩm khác của cùng tác giả; site không có bong bóng bình luận theo đoạn và không có ảnh bìa trong danh sách.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Xiaoxiaoshuo8] Thiên Bạch Vũ (千白羽)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/xiaoxiaoshuo8/plugin.zip",
+      "version": 1,
+      "source": "https://www.xiaoxiaoshuo8.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/xiaoxiaoshuo8/icon.png",
+      "description": "千白羽轻小说交流站 Thiên Bạch Vũ (xiaoxiaoshuo8.com) - Truyện chữ khinh tiểu thuyết Trung Quốc, tab toàn bộ truyện, xếp hạng và 6 thể loại, tìm kiếm theo tên truyện/tác giả, chi tiết, mục lục đầy đủ theo quyển và đọc chương miễn phí đến chương mới nhất. Có gợi ý đọc thêm và tác phẩm khác của cùng tác giả; site không có bình luận độc giả và bong bóng bình luận theo đoạn. Site đôi lúc tải chậm.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Wcshuba] Vô Sai Thư Ba (無錯書吧)",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/wcshuba/plugin.zip",
+      "version": 1,
+      "source": "https://www.wcshuba.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/wcshuba/icon.png",
+      "description": "Truyện chữ Vô Sai Thư Ba / 無錯書吧 (wcshuba.com), chữ phồn thể, port từ nguồn Legado 無錯. Tab thể loại và bảng xếp hạng, tìm kiếm, chi tiết, mục lục phân trang và đọc chương đầy đủ miễn phí tới chương mới nhất, giải mã nội dung ngay trong plugin. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+      "type": "novel",
+      "locale": "zh-TW"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "[Wcshuba] Vô Sai Thư Ba (無錯書吧)",
+    "author": "anbanhstrangs",
+    "version": 1,
+    "source": "https://www.wcshuba.com",
+    "regexp": "(https?://)?(www\\.)?wcshuba\\.com/book/\\d+\\.html",
+    "description": "Truyện chữ Vô Sai Thư Ba / 無錯書吧 (wcshuba.com), chữ phồn thể, port từ nguồn Legado 無錯. Tab thể loại và bảng xếp hạng, tìm kiếm, chi tiết, mục lục phân trang và đọc chương đầy đủ miễn phí tới chương mới nhất, giải mã nội dung ngay trong plugin. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn.",
+    "locale": "zh-TW",
+    "type": "novel",
+    "nsfw": false,
+    "encrypt": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://www.wcshuba.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
