@@ -1,6 +1,6 @@
 # vBook Extensions — anbanhstrangs
 
-Bộ plugin vBook cho truyện chữ, manga, nghe sách và video Trung Quốc.
+Bộ plugin vBook cho truyện chữ, manga và video Trung Quốc.
 
 ## Thêm vào vBook
 
@@ -25,7 +25,6 @@ Mục lục theo loại (không gồm plugin 18+):
 | [Bilixs] Bili Tiểu Thuyết | novel | v3 | Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được. |
 | [QQ] Sáng Thế Trung Văn | novel | v3 | Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. Thể loại Huyền huyễn, Võ hiệp, Lịch sử, Du hí, Khoa huyễn, Khinh tiểu thuyết, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương; dán cookie đăng nhập QQ vào cài đặt nguồn để đọc chương đã mua. Có bình luận độc giả nổi bật, bong bóng bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
 | [DM5] Động Mạn Ốc | comic | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. Tất cả truyện, mới cập nhật, thể loại nhiệt huyết, mạo hiểm, kỳ huyễn, huyền nghi, thiếu nữ, khoa huyễn, học đường, hài hước, đang ra, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc từng chương. |
-| [Fanqie] Nghe Sách | audio | v2 | Nghe sách Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị, nhiều giọng đọc AI, kênh nghe sách hot, tìm kiếm, chi tiết truyện, mục lục và phát audio từng chương. |
 | [Fanqie] Phim Ngắn Direct | video | v4 | Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị) kèm kênh đoản kịch và mạn kịch Thất Miêu phát được thật qua m3u8, vì Fanqie đang chặn phát ẩn danh và server dự phòng cũ đã chết. Tìm kiếm gộp hai nguồn, chi tiết và xem từng tập; phim Fanqie trùng tên bên Thất Miêu sẽ tự chuyển sang link Thất Miêu. Nếu muốn phát trực tiếp Fanqie, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn. |
 | [Fanqie] Manga | comic | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. Kênh manga tuyển chọn, tab thể loại, tìm kiếm, chi tiết truyện và đọc từng chương. |
 | [iQIYI] Manga Miễn Phí | comic | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. Tab nhân khí, mới cập nhật, mới lên sóng, đang ra, đã hoàn thành và thể loại; tìm kiếm chỉ giữ truyện tranh miễn phí, xem chi tiết, mục lục và đọc ảnh chương bản gốc. |

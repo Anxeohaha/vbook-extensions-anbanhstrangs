@@ -60,17 +60,6 @@
       "locale": "zh-CN"
     },
     {
-      "name": "[Fanqie] Nghe Sách",
-      "author": "anbanhstrangs",
-      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-audio/plugin.zip",
-      "version": 2,
-      "source": "https://fanqienovel.com",
-      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-audio/icon.png",
-      "description": "Nghe sách Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị, nhiều giọng đọc AI, kênh nghe sách hot, tìm kiếm, chi tiết truyện, mục lục và phát audio từng chương.",
-      "type": "audio",
-      "locale": "zh-CN"
-    },
-    {
       "name": "[Fanqie] Phim Ngắn Direct",
       "author": "anbanhstrangs",
       "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-duanju-direct/plugin.zip",
