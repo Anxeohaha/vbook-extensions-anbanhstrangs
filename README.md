@@ -15,6 +15,7 @@ Mục lục theo loại
 - Truyện chữ: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/novel_extension.json`
 - Manga: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manga_extension.json`
 - Video: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/video_extension.json`
+- 18+: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/18+_extension.json`
 
 ## Danh sách plugin
 
@@ -69,9 +70,10 @@ Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cà
 
 ### 18+ (20)
 
+#### Truyện chữ (14)
+
 - [Banshanren] Ban Sơn Nhân
 - [Alicesw] Ái Lệ Ti Thư Ốc
-- [Nnmh] 楠楠漫画
 - [Fxshu] Hủ Tiểu Thuyết
 - [SpudNovel] Thổ Đậu Tiểu Thuyết Võng
 - [Quduwx] Khứ Độc Thư
@@ -79,13 +81,17 @@ Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cà
 - [Geged] Cách Cách Đảng
 - [03Banzhu] Đệ Nhất Bản Chủ
 - [Lanhaisou] Lam Hải Sưu Thư
-- [Jinman] Cấm Mạn Thiên Đường
 - [Cool18] Cấm Kỵ Thư Ốc
 - [Haitangshuwu] Hải Đường Thư Ốc
-- [Kxmanhua] 开心看漫画
-- [Nnhm] 鸟鸟韩漫
-- [ManwaWeb] Mạn Oa Truyện Tranh Web
 - [KKAV] KKAV Tiểu Thuyết
 - [Fuwenge] Hủ Văn Các
 - [Icu] Hoàng Khu Tiểu Thuyết
+
+#### Manga (6)
+
+- [Nnmh] 楠楠漫画
+- [Jinman] Cấm Mạn Thiên Đường
+- [Kxmanhua] 开心看漫画
+- [Nnhm] 鸟鸟韩漫
+- [ManwaWeb] Mạn Oa Truyện Tranh Web
 - [ExHentai] ExHentai
