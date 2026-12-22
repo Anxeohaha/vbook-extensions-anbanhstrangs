@@ -10,7 +10,7 @@ Thêm địa chỉ mục lục sau vào mục kho plugin của vBook:
 https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/plugin.json
 ```
 
-Mục lục theo loại (không gồm plugin 18+):
+Mục lục theo loại
 
 - Truyện chữ: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/novel_extension.json`
 - Manga: `https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manga_extension.json`
