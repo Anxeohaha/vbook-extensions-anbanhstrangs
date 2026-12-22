@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "author": "anbanhstrangs",
+    "description": "Bộ plugin 18+ vBook của anbanhstrangs"
+  },
+  "data": [
+    {
+      "name": "[Banshanren] Ban Sơn Nhân",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/banshanren/plugin.zip",
+      "version": 2,
+      "source": "https://www.banshanren.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/banshanren/icon.png",
+      "description": "搬山人小说网 (banshanren.org) - Truyện chữ Trung Quốc đọc miễn phí, có tab mới cập nhật, mới lên sóng, nhân khí, bảng xếp hạng và thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Nội dung người lớn. Có bình luận độc giả và mục tác phẩm khác của cùng tác giả ở trang chi tiết.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Alicesw] Ái Lệ Ti Thư Ốc",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/alicesw/plugin.zip",
+      "version": 1,
+      "source": "https://www.alicesw.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/alicesw/icon.png",
+      "description": "爱丽丝书屋 (alicesw.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí qua API chính thức của site, có tab mới cập nhật, đọc nhiều, yêu thích và các thể loại đô thị, huyền huyễn, xuyên việt, hệ thống..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương trả phí cần mua trên web). Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Nnmh] 楠楠漫画",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnmh-manga/plugin.zip",
+      "version": 1,
+      "source": "https://www.nnmh.app",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnmh-manga/icon.png",
+      "description": "Truyện tranh 楠楠漫画 (nnmh.app): manhwa Hàn và đam mỹ cập nhật mới, nhân khí, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn.",
+      "type": "comic",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Fxshu] Hủ Tiểu Thuyết",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fxshu/plugin.zip",
+      "version": 1,
+      "source": "https://fxshu.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fxshu/icon.png",
+      "description": "腐小说 (fxshu.org) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab hiện đại, cổ đại, xuyên việt, kỳ huyễn, võng du, đồng nhân, bách hợp, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có ảnh bìa và không có bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[SpudNovel] Thổ Đậu Tiểu Thuyết Võng",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/spudnovel/plugin.zip",
+      "version": 1,
+      "source": "https://spudnovel.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/spudnovel/icon.png",
+      "description": "土豆小说网 (spudnovel.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab thể loại đô thị, huyền huyễn, ngôn tình, chủng điền..., tìm kiếm, chi tiết, mục lục đầy đủ theo quyển và đọc chương. Có tác phẩm khác của cùng tác giả và bình luận độc giả khi truyện có bình luận; site không có bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Quduwx] Khứ Độc Thư",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/quduwx/plugin.zip",
+      "version": 1,
+      "source": "http://www.quduwx.net",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/quduwx/icon.png",
+      "description": "去读书 (quduwx.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab miễn phí, VIP và các thể loại huyền huyễn, võ hiệp, đô thị, lịch sử..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương VIP có thể cần mua trên web). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Ik8] Ái Khán Ba",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/ik8/plugin.zip",
+      "version": 1,
+      "source": "https://ik8.net",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/ik8/icon.png",
+      "description": "爱看吧 (ik8.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab trường thiên, tổng hợp, võ hiệp, đô thị, huyền huyễn, nữ sinh, hiện đại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương qua API của site (site phản hồi chậm, chương có thể mất 10-30 giây). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Geged] Cách Cách Đảng",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/geged/plugin.zip",
+      "version": 1,
+      "source": "https://www.geged.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/geged/icon.png",
+      "description": "格格党 (geged.org) - Truyện chữ Trung Quốc đọc miễn phí theo thể loại huyền huyễn, võ hiệp, đô thị, lịch sử, khoa học, game, nữ sinh. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ, đọc chương (tự ghép các trang trong chương) và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[03Banzhu] Đệ Nhất Bản Chủ",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/banzhu/plugin.zip",
+      "version": 1,
+      "source": "https://m.03banzhu.cc",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/banzhu/icon.png",
+      "description": "第一版主网 (m.03banzhu.cc) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab mới cập nhật, nhân khí, sách mới, số chữ và toàn bản, tìm kiếm, chi tiết, mục lục đầy đủ (kể cả truyện dài nhiều trang mục lục), đọc chương và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Lanhaisou] Lam Hải Sưu Thư",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/lanhaisou/plugin.zip",
+      "version": 1,
+      "source": "https://www.bookseek2027.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/lanhaisou/icon.png",
+      "description": "蓝海搜书 (lanlanbo.com đã chuyển sang bookseek2027.com) - Tìm kiếm truyện chữ Trung Quốc 18+ theo từ khóa/thể loại, chi tiết và mục lục lấy từ nguồn đọc liên kết, đọc chương đầy đủ. Có tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn; bìa thường là ảnh mặc định của site.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Jinman] Cấm Mạn Thiên Đường",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/jinman/plugin.zip",
+      "version": 1,
+      "source": "https://www.cdnhjk.net",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/jinman/icon.png",
+      "description": "Cấm Mạn Thiên Đường qua API app (cdnhjk.net): mới nhất, xem nhiều, hot ngày/tuần/tháng, sưu tầm và các mục phân loại. Tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương (tự ghép lại ảnh bị xáo lát). Nội dung người lớn.",
+      "type": "comic",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Cool18] Cấm Kỵ Thư Ốc",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/cool18/plugin.zip",
+      "version": 1,
+      "source": "https://www.cool18.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/cool18/icon.png",
+      "description": "禁忌书屋 Cool18 (cool18.com/bbs4) - Truyện chữ 18+ dạng bài diễn đàn, có tab tinh hoa, nguyên sang và các thể loại đô thị, học đường, cổ phong, huyền huyễn, luân lý..., tìm kiếm theo từ khoá/tác giả, mục lục gồm bài chính và chương tiếp nối, đọc nội dung đầy đủ. Có bình luận độc giả và bài khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Haitangshuwu] Hải Đường Thư Ốc",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/haitangshuwu/plugin.zip",
+      "version": 2,
+      "source": "https://wap.haitangshuwu.info",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/haitangshuwu/icon.png",
+      "description": "海棠书屋 (wap.haitangshuwu.info) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab hoàn bản, bảng xếp hạng click và các thể loại huyền huyễn, võ hiệp, đô thị, lịch sử, khoa huyễn..., tìm kiếm theo tên truyện, chi tiết, mục lục đầy đủ và đọc chương. Có tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bình luận độc giả và bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Kxmanhua] 开心看漫画",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/kxmanhua/plugin.zip",
+      "version": 1,
+      "source": "https://kxmanhua.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/kxmanhua/icon.png",
+      "description": "Truyện tranh 18+ 开心看漫画 (kxmanhua.com): tab tất cả, truyện 3D, manhwa Hàn, manga Nhật, người thật, đam mỹ BL, đã hoàn thành, đang ra, mới cập nhật, mới lên kệ và bảng xếp hạng, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn; một số truyện cũ ảnh trống ở nguồn.",
+      "type": "comic",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Nnhm] 鸟鸟韩漫",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnhm/plugin.zip",
+      "version": 1,
+      "source": "https://nnhm91.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/nnhm/icon.png",
+      "description": "Truyện tranh 18+ 鸟鸟韩漫 (nnhm91.com): tab mới cập nhật, truyện mới, đề cử, top ngày/tuần/tháng/tổng, tất cả, đã hoàn thành, đang ra, hot nhất và nhiều thể loại manhwa Hàn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương (có host ảnh dự phòng). Nội dung người lớn, miễn phí.",
+      "type": "comic",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[ManwaWeb] Mạn Oa Truyện Tranh Web",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manwaweb/plugin.zip",
+      "version": 4,
+      "source": "https://www.manwacx.cc",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/manwaweb/icon.png",
+      "description": "Mạn Oa truyện tranh bản web (manwacx.cc, host chuyển hướng từ manwaai.cc): tab mới cập nhật/mới/hot và thể loại, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Đổi Domain trong cài đặt nếu line chết. Nội dung người lớn.",
+      "type": "comic",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[KKAV] KKAV Tiểu Thuyết",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/kkav/plugin.zip",
+      "version": 1,
+      "source": "https://www.58ztmp.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/kkav/icon.png",
+      "description": "KKAV (78tdzj.com, domain thật đổi theo ngày, hiện www.58ztmp.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí toàn văn một chương, có tab đô thị kích tình, gia đình loạn luân, nhân thê trao đổi, học đường xuân sắc và tìm kiếm theo tiêu đề trong các truyện mới. Plugin tự dò domain mới từ trang phát hành khi domain cũ chết, cũng đổi được ở mục Domain. Site không có ảnh bìa, tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Fuwenge] Hủ Văn Các",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fuwenge/plugin.zip",
+      "version": 1,
+      "source": "https://m.fuwenge.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fuwenge/icon.png",
+      "description": "腐文阁 (m.fuwenge.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab học đường, đô thị, cổ đại, lãng mạn, đam mỹ, bách hợp, đồng nhân, kỳ huyễn, võng du, khoa huyễn, kinh dị, trinh thám, võ hiệp, lịch sử, xuyên việt, tổng hợp, tìm kiếm theo tên/tác giả, mục lục phân trang đầy đủ và đọc chương. Có tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bình luận độc giả và không có bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[Icu] Hoàng Khu Tiểu Thuyết",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/icu/plugin.zip",
+      "version": 1,
+      "source": "https://ztopaq7zrz.hq555.icu:1678",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/icu/icon.png",
+      "description": "Icu/Hoàng Khu (hq555.icu, trang vĩnh viễn huangqu.top) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab đô thị, học đường, nhân thê, loạn luân, xuyên việt, tu tiên, chức trường, hương thôn, tìm kiếm theo từ khoá, chi tiết, mục lục và đọc chương đầy đủ. Domain hay đổi, đổi được ở mục Domain khi lấy địa chỉ mới từ huangqu.top. Site không có tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "[ExHentai] ExHentai",
+      "author": "anbanhstrangs",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/exhentai/plugin.zip",
+      "version": 1,
+      "source": "https://exhentai.org",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/exhentai/icon.png",
+      "description": "ExHentai (exhentai.org): tab mới nhất, phổ biến, Doujinshi, Manga, Artist CG, Game CG, Image Set, Cosplay, Asian Porn, Non-H, Western, Misc. Tìm kiếm theo từ khóa/tag, chi tiết, mục lục theo cụm 20 trang và đọc ảnh gốc từng trang. Không có Cookie thì tự dùng bản công khai e-hentai.org; dán Cookie đăng nhập (ipb_member_id + ipb_pass_hash) trong cài đặt nguồn để vào exhentai.org đầy đủ. Nội dung người lớn.",
+      "type": "comic",
+      "locale": "en"
+    }
+  ]
+}
