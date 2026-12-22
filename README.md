@@ -18,60 +18,74 @@ Mục lục theo loại
 
 ## Danh sách plugin
 
+### Truyện chữ (22)
+
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
-| [Banshanren] Ban Sơn Nhân | novel | v2 | 搬山人小说网 (banshanren.org) - Truyện chữ Trung Quốc đọc miễn phí, có tab mới cập nhật, mới lên sóng, nhân khí, bảng xếp hạng và thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Nội dung người lớn. |
-| [Baozi] Bánh Bao Manga | comic | v1 | Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. |
-| [Bilixs] Bili Tiểu Thuyết | novel | v3 | Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). Duyệt mới cập nhật, click tuần/tháng, yêu thích, chi tiết, mục lục theo tập và đọc chương đầy đủ; tìm kiếm của site có captcha nên có thể không dùng được. |
-| [QQ] Sáng Thế Trung Văn | novel | v3 | Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. Thể loại Huyền huyễn, Võ hiệp, Lịch sử, Du hí, Khoa huyễn, Khinh tiểu thuyết, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương; dán cookie đăng nhập QQ vào cài đặt nguồn để đọc chương đã mua. Có bình luận độc giả nổi bật, bong bóng bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
-| [DM5] Động Mạn Ốc | comic | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. Tất cả truyện, mới cập nhật, thể loại nhiệt huyết, mạo hiểm, kỳ huyễn, huyền nghi, thiếu nữ, khoa huyễn, học đường, hài hước, đang ra, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc từng chương. |
-| [Fanqie] Phim Ngắn Direct | video | v4 | Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị) kèm kênh đoản kịch và mạn kịch Thất Miêu phát được thật qua m3u8, vì Fanqie đang chặn phát ẩn danh và server dự phòng cũ đã chết. Tìm kiếm gộp hai nguồn, chi tiết và xem từng tập; phim Fanqie trùng tên bên Thất Miêu sẽ tự chuyển sang link Thất Miêu. Nếu muốn phát trực tiếp Fanqie, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn. |
-| [Fanqie] Manga | comic | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. Kênh manga tuyển chọn, tab thể loại, tìm kiếm, chi tiết truyện và đọc từng chương. |
-| [iQIYI] Manga Miễn Phí | comic | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. Tab nhân khí, mới cập nhật, mới lên sóng, đang ra, đã hoàn thành và thể loại; tìm kiếm chỉ giữ truyện tranh miễn phí, xem chi tiết, mục lục và đọc ảnh chương bản gốc. |
-| [iQIYI] Ái Kỳ Nghệ Tiểu Thuyết | novel | v1 | Truyện chữ Ái Kỳ Nghệ Tiểu Thuyết (wenxue.iqiyi.com) chính thống. Thư viện nam tần, nữ tần, đô thị, huyền nghi, lịch sử, ngôn tình, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương trả phí chỉ xem trước nếu chưa đăng nhập mua. |
-| [JJWXC] Tấn Giang Văn Học | novel | v3 | Tấn Giang Văn Học Thành (jjwxc.net) lấy trực tiếp API app Android chính thống. Ngôn tình, thuần ái, bách hợp, vô CP, huyền huyễn, đô thị, cổ đại, trọng sinh, tìm kiếm, chi tiết, mục lục và đọc chương; chương VIP cần token tài khoản đã mua dán vào cài đặt nguồn. Có bình luận độc giả chương mới nhất, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
-| [Kuaikan] Khoái Khán Manga | comic | v1 | Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. Tab thể loại luyến ái, cổ phong, huyền huyễn, tổng tài, trọng sinh...; tìm kiếm, chi tiết, mục lục và đọc ảnh chương. Chương trả phí/VIP cần đăng nhập mua trên trang gốc. |
-| [NetflixGC] Nại Phi Công Xưởng | video | v1 | 奈飞工厂 (netflixgc.com) - Phim điện ảnh, phim bộ, mạn kịch, tổng nghệ và phim tài liệu, nhiều nguồn phát m3u8. Tab kênh, tìm kiếm, chi tiết phim, danh sách tập và phát trực tiếp. |
-| [OmoFun] Động Mạn | video | v1 | OmoFun (omofuns.com) - Anime Nhật, quốc mạn, kịch trường bản và đặc nhiếp, nhiều nguồn phát m3u8/MP4. Tab thể loại, tìm kiếm, chi tiết phim, danh sách tập và phát trực tiếp. |
-| [Qidian] Khởi Điểm | novel | v5 | Tiểu thuyết Qidian / Khởi Điểm (m.qidian.com) qua dữ liệu SSR của bản di động. Bảng xếp hạng nguyệt phiếu, bán chạy, sách mới, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương; dán cookie đăng nhập vào cài đặt nguồn để đọc toàn văn chương VIP đã mua, có nút kiểm tra cookie còn sống hay không. Có bình luận độc giả từ thư hữu quyển, bong bóng bình luận theo từng đoạn văn khi đọc chương và mục tác phẩm khác của cùng tác giả. |
-| [Qimao] Thất Miêu | novel | v2 | Truyện chữ Thất Miêu / Qimao (七猫小说) lấy trực tiếp API ứng dụng chính thức, ký MD5 và giải mã AES nội dung chương. Bảng xếp hạng nam nữ, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương miễn phí. |
-| [QQ]Book | novel | v12 | QQ阅读 (book.qq.com) - Truyện chữ Trung Quốc từ Tencent, lấy trực tiếp qua API. Bảng xếp hạng, thể loại, tìm kiếm, chi tiết truyện và đọc chương. Có bong bóng bình luận đoạn văn trong chương, bình luận độc giả nổi bật và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
-| [书海阁] Thư Hải Các | novel | v9 | Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. Bảng xếp hạng, 8 thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; plugin tự xác thực trình duyệt, khi bị giới hạn sẽ tự đọc qua trình duyệt ẩn trong app và tự giải captcha trượt, chương đã đọc được lưu cache. Chương VIP cần mua trên trang gốc. Có mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
-| [Shuqi] Thư Kỳ | novel | v2 | Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. Bảng xếp hạng nam tần, nữ tần, toàn trạm, thể loại, tìm kiếm, chi tiết, mục lục và đọc chương kể cả chương VIP qua CDN. |
-| [QQ] Tencent Comics | comic | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. Trang chủ, bảng tăng vọt, thể loại, tìm kiếm, chi tiết, mục lục và đọc từng chương; chương VIP cần cookie tài khoản đã mua. |
-| [Zongheng] Tung Hoành | novel | v3 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. Danh mục huyền huyễn, võ hiệp tiên hiệp, đô thị, lịch sử, khoa huyễn, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP cần cookie tài khoản đã mua. Có bình luận độc giả (khu thảo luận sách), bong bóng bình luận đoạn văn trong chương và mục tác phẩm khác của cùng tác giả ở trang chi tiết. |
-| [Readnovel] Hồng Tụ Thiêm Hương | novel | v2 | Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. Bảng Hồng Tụ phong vân, thể loại hiện đại/cổ đại/huyền huyễn ngôn tình, tiên hiệp, thanh xuân, huyền nghi, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương; chương VIP chỉ xem trước nếu chưa dán cookie đăng nhập đã mua vào cài đặt nguồn. |
-| [Shaonian] Thiếu Niên Mộng | novel | v2 | Tiểu thuyết Thiếu Niên Mộng / 少年梦阅读 (api.shaoniandream.com) qua API app chính thức. Tab mới cập nhật, trọng sinh, hệ thống, tổng mạn, mạt thế, tìm kiếm, chi tiết, mục lục theo quyển kèm đánh dấu chương VIP và đọc chương đầy đủ (kèm ảnh minh hoạ trong chương). Chương VIP chỉ xem trước khi chưa đăng nhập; điền số điện thoại và mật khẩu tài khoản Thiếu Niên Mộng vào cài đặt nguồn để đọc chương đã đăng ký mua. Máy chủ nguồn hay ngắt kết nối nên nguồn tự thử lại nhiều lần. Có bình luận độc giả ở trang chi tiết, bình luận theo đoạn văn trong chương và mục tác phẩm khác của cùng tác giả. |
-| [QQ] QQ Browser (QQ浏览器) | novel | v1 | Truyện chữ QQ Browser / QQ浏览器小说 (novel.html5.qq.com), gộp hai nguồn Legado QQ浏览器 và QQ浏览器-完整分类-v7: 22 tab xếp hạng nam nữ, thuần ái và truyện ngắn, tìm kiếm gộp QQ Browser với QQ Đọc và tự khử trùng, chi tiết, mục lục đầy đủ và đọc chương qua API quảng cáo miễn phí của QQ. Có bình luận độc giả, bong bóng bình luận theo đoạn văn và mục tác phẩm khác của cùng tác giả qua hệ thống QQ Đọc dùng chung mã truyện. |
-| [Deqixs] Đắc Kỳ (得奇小说) | novel | v1 | Truyện chữ Đắc Kỳ / 得奇小说网, port từ nguồn Legado 得奇小说 (deqixs.co đã chết, deqixs.cc chuyển hướng sang deqixss.com). Tab thể loại và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ ngay trên trang truyện và đọc chương qua API token của trang. Có mục tác phẩm khác của cùng tác giả; nguồn không có bình luận độc giả hay bình luận theo đoạn văn. |
-| [Alicesw] Ái Lệ Ti Thư Ốc | novel | v1 | 爱丽丝书屋 (alicesw.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí qua API chính thức của site, có tab mới cập nhật, đọc nhiều, yêu thích và các thể loại đô thị, huyền huyễn, xuyên việt, hệ thống..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương trả phí cần mua trên web). Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn. |
-| [Eayue] Thần Ma - Nghi Sưu Tiểu Thuyết | novel | v1 | 宜搜小说 (book.eayue.com) - Truyện chữ Trung Quốc, có tab thể loại huyền huyễn, đô thị, võ hiệp tiên hiệp, ngôn tình..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương miễn phí (chương thu phí cần tài khoản VIP của site). Có mục tác phẩm khác của cùng tác giả và truyện đề cử ở trang chi tiết; site không có bình luận độc giả hay bong bóng bình luận theo đoạn. |
-| [Wuji] Vô Cực Thư Viện | novel | v1 | 无极书院 (m.wjzxchina.com) - Truyện chữ Trung Quốc đọc miễn phí, có tab thể loại huyền huyễn, tiên hiệp, đô thị, khoa huyễn, ngôn tình, du hí, nhị thứ nguyên, linh dị, lịch sử, thư khố, truyện hoàn bản và bảng xếp hạng, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Có mục truyện liên quan ở trang chi tiết; site không có bình luận độc giả hay tác phẩm cùng tác giả. |
-| [Pinshuzhai] Phẩm Thư Trai | novel | v1 | 品书斋 (pinshuzhai.com) - Sách xuất bản và truyện chữ Trung Quốc đọc miễn phí, chủ yếu văn học Trung Quốc/thế giới, kinh điển danh trứ, huyền nghi, tản văn, truyền ký, kèm mục võng lạc tiểu thuyết theo thể loại. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Không cần đăng nhập. Site tải khá chậm, có lúc đứt kết nối, thử lại sau ít phút. Site không có bình luận độc giả hay tác phẩm cùng tác giả. |
-| [Antbyw] 漫画搬运 Manga | comic | v1 | Truyện tranh 漫画搬运 / ant搬运网 (antbyw.com): manga Nhật theo thể loại (nhiệt huyết, mạo hiểm, ma huyễn, hài hước...), tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. |
-| [Nnmh] 楠楠漫画 | comic | v1 | Truyện tranh 楠楠漫画 (nnmh.app): manhwa Hàn và đam mỹ cập nhật mới, nhân khí, đã hoàn thành, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn. |
+| [Bilixs] Bili Tiểu Thuyết | Truyện chữ | v3 | Tiểu thuyết tiếng Trung từ Bili (bilixs.net, gương cùng hệ BiliNovel). |
+| [iQIYI] Ái Kỳ Nghệ Tiểu Thuyết | Truyện chữ | v1 | Truyện chữ Ái Kỳ Nghệ Tiểu Thuyết (wenxue.iqiyi.com) chính thống. |
+| [JJWXC] Tấn Giang Văn Học | Truyện chữ | v3 | Tấn Giang Văn Học Thành (jjwxc.net) lấy trực tiếp API app Android chính thống. |
+| [Qidian] Khởi Điểm | Truyện chữ | v5 | Tiểu thuyết Qidian / Khởi Điểm (m.qidian.com) qua dữ liệu SSR của bản di động. |
+| [Qimao] Thất Miêu | Truyện chữ | v2 | Truyện chữ Thất Miêu / Qimao (七猫小说) lấy trực tiếp API ứng dụng chính thức, ký MD5 và giải mã AES nội dung chương. |
+| [QQ]Book | Truyện chữ | v12 | QQ阅读 (book.qq.com) - Truyện chữ Trung Quốc từ Tencent, lấy trực tiếp qua API. |
+| [QQ] Sáng Thế Trung Văn | Truyện chữ | v3 | Tiểu thuyết Sáng Thế Trung Văn / 创世中文 (m.chuangshi.qq.com), nguồn chính thống của QQ. |
+| [Readnovel] Hồng Tụ Thiêm Hương | Truyện chữ | v2 | Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. |
+| [Shuqi] Thư Kỳ | Truyện chữ | v2 | Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. |
+| [Zongheng] Tung Hoành | Truyện chữ | v3 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. |
+| [书海阁] Thư Hải Các | Truyện chữ | v9 | Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. |
+| [Shaonian] Thiếu Niên Mộng | Truyện chữ | v2 | Tiểu thuyết Thiếu Niên Mộng / 少年梦阅读 (api.shaoniandream.com) qua API app chính thức. |
+| [QQ] QQ Browser (QQ浏览器) | Truyện chữ | v1 | Truyện chữ QQ Browser (novel.html5.qq.com), 22 tab xếp hạng/thể loại, có bình luận, bong bóng đoạn văn và cùng tác giả. |
+| [Deqixs] Đắc Kỳ (得奇小说) | Truyện chữ | v1 | Truyện chữ Đắc Kỳ / 得奇小说网, port từ nguồn Legado 得奇小说 (deqixs.co đã chết, deqixs.cc chuyển hướng sang deqixss.com). |
+| [Eayue] Thần Ma - Nghi Sưu Tiểu Thuyết | Truyện chữ | v1 | Truyện chữ Nghi Sưu (book.eayue.com), đọc chương miễn phí, chương thu phí cần VIP của site. |
+| [Wuji] Vô Cực Thư Viện | Truyện chữ | v1 | Truyện chữ Vô Cực Thư Viện (m.wjzxchina.com) đọc miễn phí, không cần đăng nhập. |
+| [Pinshuzhai] Phẩm Thư Trai | Truyện chữ | v1 | Sách xuất bản và truyện chữ (pinshuzhai.com) đọc miễn phí; site tải khá chậm. |
+| [Faloo] Phi Lô (飞卢小说) | Truyện chữ | v1 | Truyện chữ Phi Lô (b.faloo.com), đọc chương miễn phí, chương VIP đánh dấu khoá, có bình luận và cùng tác giả. |
+| [SF] SF轻小说 / 菠萝包 | Truyện chữ | v1 | Tiểu thuyết SF轻小说 / 菠萝包 (sfacg.com) qua API mini-program chính thức của site. |
+| [Liên Thành] 连城读书 | Truyện chữ | v1 | Tiểu thuyết Liên Thành Độc Thư / 连城读书 (h5.lc1001.com), nguồn chính thống thiên về nữ tần, ngôn tình, đam mỹ và đồng nhân, có cả nam tần. |
+| [Cread] Trung Văn Thư Thành | Truyện chữ | v1 | Truyện chữ Trung Văn Thư Thành / Cread (中文书城) lấy trực tiếp API ứng dụng Miễn Phí Truy Thư chính thức. |
+| [Kuaiyan] Khoái Nhãn Khán Thư (快眼看书) | Truyện chữ | v1 | Truyện chữ Khoái Nhãn Khán Thư, mục lục đầy đủ và đọc chương đầy đủ. |
 
-| [Faloo] Phi Lô (飞卢小说) | novel | v1 | Truyện chữ Phi Lô / 飞卢小说网 (b.faloo.com, kho chính của nguồn Legado tongren.faloo.com): tab đồng nhân và các thể loại, hoàn bản, miễn phí, VIP, tìm kiếm theo tên truyện (mã GB2312), chi tiết, mục lục đầy đủ ngay trên trang truyện với chương VIP được đánh dấu khóa/trả phí, đọc chương miễn phí trực tiếp. Có bình luận độc giả (thư bình) phân trang và mục tác phẩm khác của cùng tác giả; nguồn không có bình luận theo đoạn văn. Chương VIP cần cookie đăng nhập Faloo đã đăng ký chương, điền vào cài đặt COOKIE trên thiết bị. |
-| [SF] SF轻小说 / 菠萝包 | novel | v1 | Tiểu thuyết SF轻小说 / 菠萝包 (sfacg.com) qua API mini-program chính thức của site. Tab mới nhất theo thể loại (ma huyễn, huyền huyễn, cổ phong, khoa huyễn, vườn trường, đô thị, du hí, đồng nhân, huyền nghi), tìm kiếm, chi tiết, mục lục theo quyển và đọc chương miễn phí; chương VIP được đánh dấu khoá/trả phí trong mục lục, có ô dán cookie đăng nhập tuỳ chọn trong cài đặt nguồn để thử đọc chương VIP đã mua. Có bình luận độc giả và mục tác phẩm khác của cùng tác giả. |
-| [Liên Thành] 连城读书 | novel | v1 | Tiểu thuyết Liên Thành Độc Thư / 连城读书 (h5.lc1001.com), nguồn chính thống thiên về nữ tần, ngôn tình, đam mỹ và đồng nhân, có cả nam tần. Bảng xếp hạng nữ/nam/đam mỹ, thể loại, tìm kiếm, chi tiết, mục lục đầy đủ kèm đánh dấu chương VIP và đọc chương miễn phí; dán uID và token đăng nhập H5 vào cài đặt nguồn để đọc chương VIP đã mua. Có bình luận độc giả phân trang, tác phẩm khác của cùng tác giả và gợi ý sách liên quan ở trang chi tiết. Máy chủ nguồn phản hồi khá chậm, mỗi lần tải có thể mất vài giây đến vài chục giây. |
-| [Cread] Trung Văn Thư Thành | novel | v1 | Truyện chữ Trung Văn Thư Thành / Cread (中文书城) lấy trực tiếp API ứng dụng Miễn Phí Truy Thư chính thức. Thể loại nam tần, nữ tần và sách xuất bản, tìm kiếm, chi tiết, mục lục theo quyển và đọc chương; chương VIP được nền tảng trợ giá nên đọc miễn phí không cần đăng nhập. Có mục tác phẩm khác của cùng tác giả và truyện mọi người đang xem. |
-| [Kuaiyan] Khoái Nhãn Khán Thư (快眼看书) | novel | v1 | Truyện chữ Khoái Nhãn Khán Thư / 快眼看书, port từ nguồn Legado 快眼看书 (xbotaodz.com và booksky.cc đều chuyển hướng sang xbotaodz.info, cùng một kho truyện; bản desktop được chọn vì mục lục đầy đủ ngay trên trang truyện). Tab bảng xếp hạng có phân trang, tab thể loại và truyện hoàn thành, tìm kiếm, chi tiết và đọc chương đầy đủ. Nguồn không có bình luận độc giả, bình luận theo đoạn văn hay danh sách tác phẩm cùng tác giả có dữ liệu thật nên không thêm các mục đó. |
+### Manga (7)
+
+| Plugin | Loại | Phiên bản | Mô tả |
+|---|---|---|---|
+| [Baozi] Bánh Bao Manga | Manga | v1 | Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. |
+| [DM5] Động Mạn Ốc | Manga | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. |
+| [Fanqie] Manga | Manga | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. |
+| [iQIYI] Manga Miễn Phí | Manga | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. |
+| [Kuaikan] Khoái Khán Manga | Manga | v1 | Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. |
+| [QQ] Tencent Comics | Manga | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. |
+| [Antbyw] 漫画搬运 Manga | Manga | v1 | Truyện tranh 漫画搬运 / ant搬运网 (antbyw.com): manga Nhật theo thể loại (nhiệt huyết, mạo hiểm, ma huyễn, hài hước...), tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. |
+
+### Video (3)
+
+| Plugin | Loại | Phiên bản | Mô tả |
+|---|---|---|---|
+| [Fanqie] Phim Ngắn Direct | Video | v4 | Phim ngắn Fanqie/Hồng Quả và đoản kịch Thất Miêu, phát m3u8; dán cookie trong cài đặt để phát trực tiếp Fanqie. |
+| [NetflixGC] Nại Phi Công Xưởng | Video | v1 | 奈飞工厂 (netflixgc.com) - Phim điện ảnh, phim bộ, mạn kịch, tổng nghệ và phim tài liệu, nhiều nguồn phát m3u8. |
+| [OmoFun] Động Mạn | Video | v1 | OmoFun (omofuns.com) - Anime Nhật, quốc mạn, kịch trường bản và đặc nhiếp, nhiều nguồn phát m3u8/MP4. |
 
 Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua.
-| [Fxshu] Hủ Tiểu Thuyết | novel | v1 | 腐小说 (fxshu.org) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab hiện đại, cổ đại, xuyên việt, kỳ huyễn, võng du, đồng nhân, bách hợp, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương. Có bình luận độc giả và tác phẩm khác của cùng tác giả ở trang chi tiết; site không có ảnh bìa và không có bong bóng bình luận theo đoạn. |
-| [SpudNovel] Thổ Đậu Tiểu Thuyết Võng | novel | v1 | 土豆小说网 (spudnovel.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab thể loại đô thị, huyền huyễn, ngôn tình, chủng điền..., tìm kiếm, chi tiết, mục lục đầy đủ theo quyển và đọc chương. Có tác phẩm khác của cùng tác giả và bình luận độc giả khi truyện có bình luận; site không có bong bóng bình luận theo đoạn. |
-| [Quduwx] Khứ Độc Thư | novel | v1 | 去读书 (quduwx.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab miễn phí, VIP và các thể loại huyền huyễn, võ hiệp, đô thị, lịch sử..., tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương (chương VIP có thể cần mua trên web). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn. |
-| [Ik8] Ái Khán Ba | novel | v1 | 爱看吧 (ik8.net) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab trường thiên, tổng hợp, võ hiệp, đô thị, huyền huyễn, nữ sinh, hiện đại, tìm kiếm, chi tiết, mục lục đầy đủ và đọc chương qua API của site (site phản hồi chậm, chương có thể mất 10-30 giây). Có tác phẩm khác của cùng tác giả; site không có bình luận và bong bóng bình luận theo đoạn. |
-| [Geged] Cách Cách Đảng | novel | v1 | 格格党 (geged.org) - Truyện chữ Trung Quốc đọc miễn phí theo thể loại huyền huyễn, võ hiệp, đô thị, lịch sử, khoa học, game, nữ sinh. Có tab thể loại, tìm kiếm, chi tiết, mục lục đầy đủ, đọc chương (tự ghép các trang trong chương) và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn. |
-| [03Banzhu] Đệ Nhất Bản Chủ | novel | v1 | 第一版主网 (m.03banzhu.cc) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab mới cập nhật, nhân khí, sách mới, số chữ và toàn bản, tìm kiếm, chi tiết, mục lục đầy đủ (kể cả truyện dài nhiều trang mục lục), đọc chương và tác phẩm cùng tác giả. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn. |
-| [Lanhaisou] Lam Hải Sưu Thư | novel | v1 | 蓝海搜书 (lanlanbo.com đã chuyển sang bookseek2027.com) - Tìm kiếm truyện chữ Trung Quốc 18+ theo từ khóa/thể loại, chi tiết và mục lục lấy từ nguồn đọc liên kết, đọc chương đầy đủ. Có tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn; bìa thường là ảnh mặc định của site. |
-| [Jinman] Cấm Mạn Thiên Đường | comic | v1 | Cấm Mạn Thiên Đường qua API app (cdnhjk.net): mới nhất, xem nhiều, hot ngày/tuần/tháng, sưu tầm và các mục phân loại. Tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương (tự ghép lại ảnh bị xáo lát). Nội dung người lớn. |
-| [Cool18] Cấm Kỵ Thư Ốc | novel | v1 | 禁忌书屋 Cool18 (cool18.com/bbs4) - Truyện chữ 18+ dạng bài diễn đàn, có tab tinh hoa, nguyên sang và các thể loại đô thị, học đường, cổ phong, huyền huyễn, luân lý..., tìm kiếm theo từ khoá/tác giả, mục lục gồm bài chính và chương tiếp nối, đọc nội dung đầy đủ. Có bình luận độc giả và bài khác của cùng tác giả ở trang chi tiết; site không có bong bóng bình luận theo đoạn. |
-| [Haitangshuwu] Hải Đường Thư Ốc | novel | v2 | 海棠书屋 (wap.haitangshuwu.info) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab hoàn bản, bảng xếp hạng click và các thể loại huyền huyễn, võ hiệp, đô thị, lịch sử, khoa huyễn..., tìm kiếm theo tên truyện, chi tiết, mục lục đầy đủ và đọc chương. Có tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bình luận độc giả và bong bóng bình luận theo đoạn. |
-| [Kxmanhua] 开心看漫画 | comic | v1 | Truyện tranh 18+ 开心看漫画 (kxmanhua.com): tab tất cả, truyện 3D, manhwa Hàn, manga Nhật, người thật, đam mỹ BL, đã hoàn thành, đang ra, mới cập nhật, mới lên kệ và bảng xếp hạng, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Nội dung người lớn; một số truyện cũ ảnh trống ở nguồn. |
-| [Nnhm] 鸟鸟韩漫 | comic | v1 | Truyện tranh 18+ 鸟鸟韩漫 (nnhm91.com): tab mới cập nhật, truyện mới, đề cử, top ngày/tuần/tháng/tổng, tất cả, đã hoàn thành, đang ra, hot nhất và nhiều thể loại manhwa Hàn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương (có host ảnh dự phòng). Nội dung người lớn, miễn phí. |
-| [ManwaWeb] Mạn Oa Truyện Tranh Web | comic | v4 | Mạn Oa truyện tranh bản web (manwacx.cc, host chuyển hướng từ manwaai.cc): tab mới cập nhật/mới/hot và thể loại, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. Đổi Domain trong cài đặt nếu line chết. Nội dung người lớn. |
-| [KKAV] KKAV Tiểu Thuyết | novel | v1 | KKAV (78tdzj.com, domain thật đổi theo ngày, hiện www.58ztmp.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí toàn văn một chương, có tab đô thị kích tình, gia đình loạn luân, nhân thê trao đổi, học đường xuân sắc và tìm kiếm theo tiêu đề trong các truyện mới. Plugin tự dò domain mới từ trang phát hành khi domain cũ chết, cũng đổi được ở mục Domain. Site không có ảnh bìa, tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn. |
-| [Fuwenge] Hủ Văn Các | novel | v1 | 腐文阁 (m.fuwenge.com) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab học đường, đô thị, cổ đại, lãng mạn, đam mỹ, bách hợp, đồng nhân, kỳ huyễn, võng du, khoa huyễn, kinh dị, trinh thám, võ hiệp, lịch sử, xuyên việt, tổng hợp, tìm kiếm theo tên/tác giả, mục lục phân trang đầy đủ và đọc chương. Có tác phẩm khác của cùng tác giả ở trang chi tiết; site không có bình luận độc giả và không có bong bóng bình luận theo đoạn. |
-| [Icu] Hoàng Khu Tiểu Thuyết | novel | v1 | Icu/Hoàng Khu (hq555.icu, trang vĩnh viễn huangqu.top) - Truyện chữ Trung Quốc 18+ đọc miễn phí, có tab đô thị, học đường, nhân thê, loạn luân, xuyên việt, tu tiên, chức trường, hương thôn, tìm kiếm theo từ khoá, chi tiết, mục lục và đọc chương đầy đủ. Domain hay đổi, đổi được ở mục Domain khi lấy địa chỉ mới từ huangqu.top. Site không có tác giả, bình luận độc giả, tác phẩm cùng tác giả hay bong bóng bình luận theo đoạn. |
-| [ExHentai] ExHentai | comic | v1 | ExHentai (exhentai.org): tab mới nhất, phổ biến, Doujinshi, Manga, Artist CG, Game CG, Image Set, Cosplay, Asian Porn, Non-H, Western, Misc. Tìm kiếm theo từ khóa/tag, chi tiết, mục lục theo cụm 20 trang và đọc ảnh gốc từng trang. Không có Cookie thì tự dùng bản công khai e-hentai.org; dán Cookie đăng nhập (ipb_member_id + ipb_pass_hash) trong cài đặt nguồn để vào exhentai.org đầy đủ. Nội dung người lớn. |
+
+### 18+ (20)
+
+- [Banshanren] Ban Sơn Nhân
+- [Alicesw] Ái Lệ Ti Thư Ốc
+- [Nnmh] 楠楠漫画
+- [Fxshu] Hủ Tiểu Thuyết
+- [SpudNovel] Thổ Đậu Tiểu Thuyết Võng
+- [Quduwx] Khứ Độc Thư
+- [Ik8] Ái Khán Ba
+- [Geged] Cách Cách Đảng
+- [03Banzhu] Đệ Nhất Bản Chủ
+- [Lanhaisou] Lam Hải Sưu Thư
+- [Jinman] Cấm Mạn Thiên Đường
+- [Cool18] Cấm Kỵ Thư Ốc
+- [Haitangshuwu] Hải Đường Thư Ốc
+- [Kxmanhua] 开心看漫画
+- [Nnhm] 鸟鸟韩漫
+- [ManwaWeb] Mạn Oa Truyện Tranh Web
+- [KKAV] KKAV Tiểu Thuyết
+- [Fuwenge] Hủ Văn Các
+- [Icu] Hoàng Khu Tiểu Thuyết
+- [ExHentai] ExHentai
