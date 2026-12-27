@@ -61,13 +61,13 @@
       "locale": "zh-CN"
     },
     {
-      "name": "[Fanqie] Phim Ngắn Direct",
+      "name": "[Fanqie] Phim Ngắn",
       "author": "anbanhstrangs",
-      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-duanju-direct/plugin.zip",
-      "version": 4,
-      "source": "https://hongguoduanju.com",
-      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-duanju-direct/icon.png",
-      "description": "Phim ngắn Fanqie / Hồng Quả lấy trực tiếp API app (ký x-argus/x-ladon, tự đăng ký thiết bị) kèm kênh đoản kịch và mạn kịch Thất Miêu phát được thật qua m3u8, vì Fanqie đang chặn phát ẩn danh và server dự phòng cũ đã chết. Tìm kiếm gộp hai nguồn, chi tiết và xem từng tập; phim Fanqie trùng tên bên Thất Miêu sẽ tự chuyển sang link Thất Miêu. Nếu muốn phát trực tiếp Fanqie, dán cookie đăng nhập hongguoduanju.com vào cài đặt nguồn.",
+      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-video/plugin.zip",
+      "version": 14,
+      "source": "https://www.hongguoduanju.com",
+      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-video/icon.png",
+      "description": "Phim ngắn Fanqie lấy trực tiếp API app: danh sách tuyển chọn, mạn kịch, động mạn, tìm kiếm theo từ khoá, chi tiết và từng tập. Tự đăng ký thiết bị ẩn danh, suy khoá CENC và giải mã ngay trong plugin, đóng gói lại thành HLS phát native tràn màn hình feed dọc, không qua server trung gian.",
       "type": "video",
       "locale": "zh-CN"
     },

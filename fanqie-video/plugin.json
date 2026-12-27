@@ -1,0 +1,55 @@
+{
+    "metadata": {
+        "name": "[Fanqie] Phim Ngắn",
+        "author": "anbanhstrangs",
+        "version": 14,
+        "source": "https://www.hongguoduanju.com",
+        "regexp": "(https?://)?(www\\.)?hongguoduanju\\.com/detail\\?series_id=\\d+",
+        "description": "Phim ngắn Fanqie lấy trực tiếp API app: danh sách tuyển chọn, mạn kịch, động mạn, tìm kiếm theo từ khoá, chi tiết và từng tập. Tự đăng ký thiết bị ẩn danh, suy khoá CENC và giải mã ngay trong plugin, đóng gói lại thành HLS phát native tràn màn hình feed dọc, không qua server trung gian.",
+        "locale": "zh-CN",
+        "type": "video",
+        "nsfw": false,
+        "encrypt": true
+    },
+    "script": {
+        "home": "home.js",
+        "genre": "genre.js",
+        "search": "search.js",
+        "detail": "detail.js",
+        "toc": "toc.js",
+        "chap": "chap.js",
+        "track": "track.js"
+    },
+    "config": {
+        "DOMAIN": {
+            "title": "Domain",
+            "default": "https://www.hongguoduanju.com",
+            "mode": "input",
+            "format": "text"
+        },
+        "VIDEO_QUALITY": {
+            "title": "Chất lượng ưu tiên",
+            "mode": "select",
+            "default": "1080p",
+            "values": [
+                "1080p",
+                "720p",
+                "540p",
+                "480p",
+                "360p",
+                "Cao nhất",
+                "Tiết kiệm"
+            ]
+        },
+        "DANMAKU": {
+            "title": "Danmaku / bình luận chạy chữ",
+            "mode": "select",
+            "default": "Dịch Việt",
+            "values": [
+                "Dịch Việt",
+                "Gốc",
+                "Tắt"
+            ]
+        }
+    }
+}

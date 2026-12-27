@@ -69,7 +69,7 @@ Mục lục theo loại
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
-| [Fanqie] Phim Ngắn Direct | Video | v4 | Phim ngắn Fanqie/Hồng Quả và đoản kịch Thất Miêu, phát m3u8; dán cookie trong cài đặt để phát trực tiếp Fanqie. |
+| [Fanqie] Phim Ngắn | Video | v14 | Phim ngắn Fanqie/Hồng Quả lấy trực tiếp API app, giải mã trong plugin, phát native tràn màn hình feed dọc kèm danmaku. |
 | [NetflixGC] Nại Phi Công Xưởng | Video | v1 | 奈飞工厂 (netflixgc.com) - Phim điện ảnh, phim bộ, mạn kịch, tổng nghệ và phim tài liệu, nhiều nguồn phát m3u8. |
 | [OmoFun] Động Mạn | Video | v1 | OmoFun (omofuns.com) - Anime Nhật, quốc mạn, kịch trường bản và đặc nhiếp, nhiều nguồn phát m3u8/MP4. |
 
