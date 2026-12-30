@@ -61,7 +61,7 @@ Mục lục theo loại
 | [DM5] Động Mạn Ốc | Manga | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. |
 | [Fanqie] Manga | Manga | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. |
 | [iQIYI] Manga Miễn Phí | Manga | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. |
-| [Kuaikan] Khoái Khán Manga | Manga | v1 | Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. |
+| [Kuaikan] Khoái Khán Manga | Manga | v2 | Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. |
 | [QQ] Tencent Comics | Manga | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. |
 | [Antbyw] 漫画搬运 Manga | Manga | v1 | Truyện tranh 漫画搬运 / ant搬运网 (antbyw.com): manga Nhật theo thể loại (nhiệt huyết, mạo hiểm, ma huyễn, hài hước...), tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương. |
 

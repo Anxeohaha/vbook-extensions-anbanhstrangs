@@ -2,7 +2,7 @@
   "metadata": {
     "name": "[Kuaikan] Khoái Khán Manga",
     "author": "anbanhstrangs",
-    "version": 1,
+    "version": 2,
     "source": "https://www.kuaikanmanhua.com",
     "regexp": "(https?://)?(www\\.)?kuaikanmanhua\\.com/web/topic/\\d+/?",
     "description": "Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. Tab thể loại luyến ái, cổ phong, huyền huyễn, tổng tài, trọng sinh...; tìm kiếm, chi tiết, mục lục và đọc ảnh chương. Chương trả phí/VIP cần đăng nhập mua trên trang gốc.",
