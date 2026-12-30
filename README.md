@@ -75,9 +75,9 @@ Mục lục theo loại
 
 Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cài đặt nguồn để đọc chương VIP đã mua.
 
-### 18+ (20)
+### 18+ (19)
 
-#### Truyện chữ (14)
+#### Truyện chữ (13)
 
 - [Banshanren] Ban Sơn Nhân
 - [Alicesw] Ái Lệ Ti Thư Ốc
@@ -87,7 +87,6 @@ Plugin chính thống (Qidian, JJWXC, Kuaikan, iQIYI...) có ô cookie trong cà
 - [Ik8] Ái Khán Ba
 - [Geged] Cách Cách Đảng
 - [03Banzhu] Đệ Nhất Bản Chủ
-- [Lanhaisou] Lam Hải Sưu Thư
 - [Cool18] Cấm Kỵ Thư Ốc
 - [Haitangshuwu] Hải Đường Thư Ốc
 - [KKAV] KKAV Tiểu Thuyết

@@ -113,18 +113,6 @@
       "tag": "nsfw"
     },
     {
-      "name": "[Lanhaisou] Lam Hải Sưu Thư",
-      "author": "anbanhstrangs",
-      "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/lanhaisou/plugin.zip",
-      "version": 1,
-      "source": "https://www.bookseek2027.com",
-      "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/lanhaisou/icon.png",
-      "description": "蓝海搜书 (lanlanbo.com đã chuyển sang bookseek2027.com) - Tìm kiếm truyện chữ Trung Quốc 18+ theo từ khóa/thể loại, chi tiết và mục lục lấy từ nguồn đọc liên kết, đọc chương đầy đủ. Có tab thể loại, tìm kiếm, chi tiết, mục lục và đọc chương. Không cần đăng nhập. Site không có bình luận độc giả hay bong bóng bình luận theo đoạn; bìa thường là ảnh mặc định của site.",
-      "type": "novel",
-      "locale": "zh-CN",
-      "tag": "nsfw"
-    },
-    {
       "name": "[Jinman] Cấm Mạn Thiên Đường",
       "author": "anbanhstrangs",
       "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/jinman/plugin.zip",
