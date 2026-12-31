@@ -58,7 +58,7 @@ Mục lục theo loại
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
-| [Baozi] Bánh Bao Manga | Manga | v1 | Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. |
+| [Baozi] Bánh Bao Manga | Manga | v2 | Truyện tranh Baozi Manga / 包子漫画 (www.baozimhcn.com), lấy danh sách qua API AMP của site. |
 | [DM5] Động Mạn Ốc | Manga | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. |
 | [Fanqie] Manga | Manga | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. |
 | [iQIYI] Manga Miễn Phí | Manga | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. |

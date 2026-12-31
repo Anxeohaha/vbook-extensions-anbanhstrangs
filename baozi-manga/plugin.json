@@ -2,11 +2,11 @@
   "metadata": {
     "name": "[Baozi] Bánh Bao Manga",
     "author": "anbanhstrangs",
-    "version": 1,
-    "source": "https://cn.bzmanga.com",
-    "description": "Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
+    "version": 2,
+    "source": "https://www.baozimhcn.com",
+    "description": "Truyện tranh Baozi Manga / 包子漫画 (www.baozimhcn.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
     "locale": "zh-CN",
-    "regexp": "(https?://)?(cn\\.|www\\.|tw\\.)?bzmanga\\.com/comic/[^/]+/?",
+    "regexp": "(https?://)?((cn\\.|www\\.|tw\\.)?bzmanga\\.com|(cn\\.|www\\.|tw\\.)?baozimh(cn)?\\.com)/comic/[^/]+/?",
     "type": "comic",
     "nsfw": false,
     "encrypt": true
@@ -22,7 +22,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "https://cn.bzmanga.com",
+      "default": "https://www.baozimhcn.com",
       "mode": "input",
       "format": "text"
     }

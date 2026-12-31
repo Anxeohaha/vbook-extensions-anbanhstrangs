@@ -8,10 +8,10 @@
       "name": "[Baozi] Bánh Bao Manga",
       "author": "anbanhstrangs",
       "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/baozi-manga/plugin.zip",
-      "version": 1,
-      "source": "https://cn.bzmanga.com",
+      "version": 2,
+      "source": "https://www.baozimhcn.com",
       "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/baozi-manga/icon.png",
-      "description": "Truyện tranh Baozi Manga / 包子漫画 (cn.bzmanga.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
+      "description": "Truyện tranh Baozi Manga / 包子漫画 (www.baozimhcn.com), lấy danh sách qua API AMP của site. Tab thể loại luyến ái, cổ phong, huyền huyễn, nhiệt huyết, đô thị, tổng tài, hàn mạn, tìm kiếm, chi tiết, mục lục và đọc ảnh từng chương.",
       "type": "comic",
       "locale": "zh-CN"
     },
