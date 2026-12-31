@@ -19,7 +19,7 @@ Mục lục theo loại
 
 ## Danh sách plugin
 
-### Truyện chữ (29)
+### Truyện chữ (30)
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
@@ -52,6 +52,7 @@ Mục lục theo loại
 | [Fushuw] Phúc Thư Võng (福书网) | Truyện chữ | v1 | Truyện chữ Phúc Thư Võng / 福书网 (m.fushuw.org) đã hoàn kết, có bình luận và cùng tác giả. |
 | [Xiaoxiaoshuo8] Thiên Bạch Vũ (千白羽) | Truyện chữ | v1 | Khinh tiểu thuyết Thiên Bạch Vũ / 千白羽 (xiaoxiaoshuo8.com) đọc miễn phí; site đôi lúc tải chậm. |
 | [Wcshuba] Vô Sai Thư Ba (無錯書吧) | Truyện chữ | v1 | Truyện chữ phồn thể Vô Sai Thư Ba / 無錯書吧 (wcshuba.com) đọc miễn phí, có cùng tác giả. |
+| [Jiuxiao] Cửu Tiêu Trung Văn Võng | Truyện chữ | v1 | Truyện chữ Cửu Tiêu Trung Văn Võng (九霄中文网, jiuxiaozw.com) qua API của trang, đọc chương đầy đủ, có đánh giá độc giả và cùng tác giả. |
 
 ### Manga (7)
 
