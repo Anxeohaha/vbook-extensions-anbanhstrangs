@@ -19,7 +19,7 @@ Mục lục theo loại
 
 ## Danh sách plugin
 
-### Truyện chữ (30)
+### Truyện chữ (29)
 
 | Plugin | Loại | Phiên bản | Mô tả |
 |---|---|---|---|
@@ -33,7 +33,6 @@ Mục lục theo loại
 | [Readnovel] Hồng Tụ Thiêm Hương | Truyện chữ | v2 | Tiểu thuyết nữ tần Hồng Tụ Thiêm Hương / 小说阅读网 (readnovel.com) chính thống của Duyệt Văn. |
 | [Shuqi] Thư Kỳ | Truyện chữ | v2 | Tiểu thuyết Thư Kỳ / 书旗小说 (shuqi.com) lấy trực tiếp API ứng dụng chính thức ở chế độ khách, không cần đăng nhập. |
 | [Zongheng] Tung Hoành | Truyện chữ | v3 | Truyện chữ Tung Hoành Trung Văn Võng (zongheng.com) lấy trực tiếp API chính thống. |
-| [书海阁] Thư Hải Các | Truyện chữ | v9 | Truyện chữ Trung Quốc từ Thư Hải Các (book.washai.net), lấy trực tiếp từ trang gốc. |
 | [Shaonian] Thiếu Niên Mộng | Truyện chữ | v2 | Tiểu thuyết Thiếu Niên Mộng / 少年梦阅读 (api.shaoniandream.com) qua API app chính thức. |
 | [QQ] QQ Browser (QQ浏览器) | Truyện chữ | v1 | Truyện chữ QQ Browser (novel.html5.qq.com), 22 tab xếp hạng/thể loại, có bình luận, bong bóng đoạn văn và cùng tác giả. |
 | [Deqixs] Đắc Kỳ (得奇小说) | Truyện chữ | v1 | Truyện chữ Đắc Kỳ / 得奇小说网, port từ nguồn Legado 得奇小说 (deqixs.co đã chết, deqixs.cc chuyển hướng sang deqixss.com). |
