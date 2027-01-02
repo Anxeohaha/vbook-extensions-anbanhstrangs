@@ -9,7 +9,7 @@
   },
   "metadata": {
     "author": "anbanhstrangs",
-    "description": "Truyện chữ Cửu Tiêu Trung Văn Võng (九霄中文网, jiuxiaozw.com) lấy trực tiếp API của trang, không cần đăng nhập. Tab trang chủ theo thể loại huyền huyễn, tiên hiệp, chư thiên vô hạn cùng bảng xếp hạng ngày, tuần, tháng, tổng, đánh giá, mới cập nhật và truyện hoàn kết; đủ 7 thể loại, tìm kiếm theo tên truyện và tác giả, chi tiết, mục lục và đọc chương đầy đủ, tự lọc dòng quảng cáo chèn trong chương. Có đánh giá của độc giả và mục tác phẩm khác của cùng tác giả. Chương dài bị trang chia thành nhiều phần (1)(2)(3) sẽ tự gộp lại đọc trọn một chương.",
+    "description": "Truyện chữ Cửu Tiêu Trung Văn Võng (九霄中文网, jiuxiaozw.com) lấy trực tiếp API của trang, không cần đăng nhập. Tab trang chủ theo thể loại huyền huyễn, tiên hiệp, chư thiên vô hạn cùng bảng xếp hạng ngày, tuần, tháng, tổng, đánh giá, mới cập nhật và truyện hoàn kết; đủ 7 thể loại, tìm kiếm theo tên truyện và tác giả, chi tiết, mục lục và đọc chương đầy đủ, tự lọc dòng quảng cáo chèn trong chương. Có đánh giá của độc giả và mục tác phẩm khác của cùng tác giả. Chương dài bị trang chia thành nhiều phần (1)(2)(3) hoặc 【上】【下】 cùng số chương sẽ tự gộp lại đọc trọn một chương.",
     "encrypt": true,
     "locale": "zh-CN",
     "name": "[Jiuxiao] Cửu Tiêu Trung Văn Võng",
@@ -17,7 +17,7 @@
     "regexp": "(https?://)?(www\\.)?jiuxiaozw\\.com/book/[^/]+/?",
     "source": "https://jiuxiaozw.com",
     "type": "novel",
-    "version": 2
+    "version": 3
   },
   "script": {
     "chap": "chap.js",
