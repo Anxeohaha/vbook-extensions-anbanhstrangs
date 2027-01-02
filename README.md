@@ -59,7 +59,7 @@ Mục lục theo loại
 |---|---|---|---|
 | [Baozi] Bánh Bao Manga | Manga | v2 | Truyện tranh Baozi Manga / 包子漫画 (www.baozimhcn.com), lấy danh sách qua API AMP của site. |
 | [DM5] Động Mạn Ốc | Manga | v1 | Truyện tranh Động Mạn Ốc / 动漫屋 (dm5.com) bản di động, giải mã danh sách ảnh chương để đọc trực tiếp. |
-| [Fanqie] Manga | Manga | v1 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. |
+| [Fanqie] Manga | Manga | v2 | Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị ẩn danh và đọc ảnh chương qua kênh batch_full. |
 | [iQIYI] Manga Miễn Phí | Manga | v1 | Truyện tranh iQIYI Manga (manhua.iqiyi.com) bản miễn phí, lấy trực tiếp qua API comic.iqiyi.com với chữ ký MD5 tạo mới mỗi lần gọi. |
 | [Kuaikan] Khoái Khán Manga | Manga | v2 | Truyện tranh Khoái Khán Manga (快看漫画, kuaikanmanhua.com) chính thống, lấy dữ liệu trực tiếp từ trang web. |
 | [QQ] Tencent Comics | Manga | v1 | Truyện tranh Tencent Comics / Đằng Tấn Động Mạn (ac.qq.com) lấy trực tiếp bản di động, giải mã dữ liệu chương để đọc ảnh. |

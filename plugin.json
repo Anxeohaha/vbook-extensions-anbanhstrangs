@@ -53,10 +53,10 @@
       "name": "[Fanqie] Manga",
       "author": "anbanhstrangs",
       "path": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-manga/plugin.zip",
-      "version": 1,
+      "version": 2,
       "source": "https://fanqienovel.com",
       "icon": "https://raw.githubusercontent.com/Anxeohaha/vbook-extensions-anbanhstrangs/main/fanqie-manga/icon.png",
-      "description": "Truyện tranh Fanqie (fanqienovel.com) lấy trực tiếp API app, tự đăng ký thiết bị và giải mã kênh CM DH để đọc ảnh chương. Kênh manga tuyển chọn, tab thể loại, tìm kiếm, chi tiết truyện và đọc từng chương.",
+      "description": "Truyện tranh Fanqie (番茄漫画) lấy trực tiếp API app, tự đăng ký thiết bị ẩn danh và đọc ảnh chương qua kênh batch_full, không qua server trung gian. Kênh manga tuyển chọn, tab thể loại, tìm kiếm, chi tiết truyện, mục lục và đọc từng chương.",
       "type": "comic",
       "locale": "zh-CN"
     },
